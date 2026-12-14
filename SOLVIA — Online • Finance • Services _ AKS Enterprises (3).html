@@ -1,0 +1,1410 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SOLVIA — Online • Finance • Services | AKS Enterprises</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            solvia: {
+              navy: '#0F294A',
+              navyDark: '#091A30',
+              teal: '#0D9488',
+              tealLight: '#14B8A6',
+              gold: '#D97706',
+              goldLight: '#F59E0B',
+              ice: '#F8FAFC'
+            }
+          },
+          fontFamily: {
+            heading: ['Montserrat', 'sans-serif'],
+            body: ['Plus Jakarta Sans', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+</head>
+<body class="bg-[#F8FAFC] text-slate-800 font-body antialiased overflow-x-hidden">
+
+  <!-- Toast Notification Banner -->
+  <div id="toastBanner" class="fixed bottom-24 right-5 z-50 hidden max-w-sm rounded-2xl bg-[#0F294A] text-white px-4 py-3.5 shadow-2xl border border-[#0D9488]/50 transition-all duration-300">
+    <div class="flex items-start gap-3">
+      <span class="mt-0.5 inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#0D9488] text-white text-xs font-bold">✓</span>
+      <div class="text-xs sm:text-sm leading-snug" id="toastMessage">Action completed.</div>
+    </div>
+  </div>
+
+  <!-- 1. TOP VENTURE & ENQUIRY STRIP -->
+  <div class="bg-[#0F294A] text-[#F8FAFC] px-4 py-2.5 border-b border-white/10">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1">
+      <div class="text-xs font-semibold tracking-wide">
+        AKS ENTERPRISES <span class="text-[#F59E0B] mx-1">|</span> <span class="font-normal text-slate-200">An AKS EMPIRE Venture</span>
+      </div>
+      <div>
+        <a href="https://wa.me/917804872610?text=Hello%20Solvia%2C%20I%20would%20like%20to%20enquire%20about%20a%20service" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-medium text-[#F8FAFC] hover:text-amber-300 transition">
+          <svg class="w-3.5 h-3.5 text-[#0D9488] shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z"/>
+          </svg>
+          <span data-i18n="topEnquiryLabel">Enquiry &amp; Booking:</span>
+          <span class="font-bold whitespace-nowrap">+91 78048 72610</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. STICKY MAIN HEADER (Strict 3-Line Stacked Brand Lockup, Zero Clipping & Zero Overlap) -->
+  <header class="bg-white sticky top-0 z-40 border-b border-slate-200 shadow-sm px-3 sm:px-6 py-2.5">
+    <div class="max-w-7xl mx-auto flex items-center justify-between gap-2">
+      <!-- Left: Custom Geometric SOLVIA SVG + 3-Line Brand Lockup -->
+      <a href="#top" class="flex items-center gap-2 sm:gap-3 min-w-0">
+        <svg class="w-9 h-9 sm:w-11 sm:h-11 shrink-0" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="SOLVIA Logo">
+          <!-- Upward Gold Chevron -->
+          <polygon points="60,8 74,20 74,33 60,21 46,33 46,20" fill="#D97706"/>
+          <!-- Deep Navy Upper S-Gateway -->
+          <path d="M43 25 L22 41 L22 62 L60 89 L83 72 L83 54 L60 71 L39 56 L39 46 L43 43 Z" fill="#0F294A"/>
+          <path d="M22 72 L60 99 L60 114 L14 80 Z" fill="#0F294A"/>
+          <path d="M77 25 L100 41 L90 48 L77 39 Z" fill="#0F294A"/>
+          <!-- Vibrant Teal Lower S-Gateway -->
+          <path d="M60 31 L98 58 L98 80 L60 114 L60 99 L83 78 L83 64 L60 47 L43 60 L43 43 Z" fill="#0D9488"/>
+        </svg>
+
+        <div class="flex flex-col justify-center min-w-0">
+          <span class="font-heading text-[19px] sm:text-2xl font-extrabold text-[#0F294A] leading-none tracking-tight">SOLVIA</span>
+          <span class="font-heading text-[10.5px] sm:text-xs font-bold text-[#0D9488] uppercase tracking-[0.06em] sm:tracking-widest leading-tight whitespace-nowrap mt-0.5">ONLINE • FINANCE</span>
+          <span class="font-heading text-[10.5px] sm:text-xs font-bold text-[#0D9488] uppercase tracking-[0.06em] sm:tracking-widest leading-tight whitespace-nowrap">• SERVICES</span>
+        </div>
+      </a>
+
+      <!-- Center Desktop Nav -->
+      <nav class="hidden lg:flex items-center gap-6 text-sm font-semibold text-slate-700">
+        <a href="#schemes" class="hover:text-[#0D9488] transition" data-i18n="navSchemes">Active Forms</a>
+        <a href="#services" class="hover:text-[#0D9488] transition" data-i18n="navServices">Services</a>
+        <a href="#emi-calculator" class="hover:text-[#0D9488] transition" data-i18n="navEmi">EMI Calculator</a>
+        <a href="#checklist" class="hover:text-[#0D9488] transition" data-i18n="navChecklist">Checklist</a>
+        <a href="#faq" class="hover:text-[#0D9488] transition" data-i18n="navFaq">Reviews &amp; FAQ</a>
+      </nav>
+
+      <!-- Right: Language Toggle & Book Service CTA -->
+      <div class="flex items-center gap-1.5 sm:gap-2.5 shrink-0">
+        <button type="button" id="langToggleBtn" onclick="toggleLanguage()" class="px-2.5 py-1.5 text-xs font-bold rounded-full border border-slate-300 bg-white hover:bg-slate-50 text-[#0F294A] shrink-0 transition cursor-pointer">
+          हिन्दी
+        </button>
+        <a href="#booking" class="px-2.5 py-1.5 sm:px-4 sm:py-2 text-xs sm:text-sm font-bold rounded-xl bg-[#0F294A] hover:bg-[#091A30] text-white shrink-0 whitespace-nowrap transition" data-i18n="navBookBtn">
+          Book Service
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- 3. HERO SECTION (SPLIT SHOWCASE LAYOUT) -->
+  <section id="top">
+    <!-- Upper White Brand Showcase Panel -->
+    <div class="bg-gradient-to-b from-white to-[#F8FAFC] px-5 pt-10 pb-10 text-center">
+      <div class="max-w-3xl mx-auto">
+        <svg class="w-24 h-24 sm:w-28 sm:h-28 mx-auto mb-5" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <polygon points="60,8 74,20 74,33 60,21 46,33 46,20" fill="#D97706"/>
+          <path d="M43 25 L22 41 L22 62 L60 89 L83 72 L83 54 L60 71 L39 56 L39 46 L43 43 Z" fill="#0F294A"/>
+          <path d="M22 72 L60 99 L60 114 L14 80 Z" fill="#0F294A"/>
+          <path d="M77 25 L100 41 L90 48 L77 39 Z" fill="#0F294A"/>
+          <path d="M60 31 L98 58 L98 80 L60 114 L60 99 L83 78 L83 64 L60 47 L43 60 L43 43 Z" fill="#0D9488"/>
+        </svg>
+
+        <h2 class="font-heading text-4xl sm:text-5xl font-extrabold text-[#0F294A] tracking-tight">SOLVIA</h2>
+        <p class="font-heading text-[10px] sm:text-xs font-bold text-[#0D9488] tracking-[0.18em] uppercase mt-1.5">
+          ONLINE • FINANCE • SERVICES
+        </p>
+
+        <!-- Location, Live Shop Status & Share Pill Row -->
+        <div class="mt-5 flex flex-wrap items-center justify-center gap-2.5">
+          <a href="https://www.google.com/maps/search/?api=1&query=Govindgarh,+Rewa,+Madhya+Pradesh" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white hover:bg-slate-50 border border-slate-200 shadow-xs text-xs sm:text-sm font-medium text-slate-700 transition">
+            <span class="w-2.5 h-2.5 rounded-full bg-[#D97706]"></span>
+            <span>Govindgarh, Rewa (M.P.)</span>
+            <span class="text-[#0D9488] font-bold text-xs">↗</span>
+          </a>
+
+          <!-- Live IST Shop Status Badge -->
+          <div id="liveShopStatusBadge" class="inline-flex items-center gap-2 px-3.5 py-2 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-800 text-xs font-bold">
+            <span id="liveShopStatusDot" class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+            <span id="liveShopStatusText">Open Now • 10:00 AM – 6:00 PM</span>
+          </div>
+
+          <!-- One-Tap Share Solvia Button -->
+          <button type="button" onclick="shareSolviaCard()" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-white hover:bg-slate-50 border border-slate-200 shadow-xs text-xs font-heading font-bold text-[#0F294A] transition cursor-pointer">
+            <svg class="w-3.5 h-3.5 text-[#0D9488]" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M7.217 10.907a2.25 2.25 0 100 2.186m0-2.186c.18.324.283.696.283 1.093s-.103.77-.283 1.093m0-2.186l9.566-5.314m-9.566 7.5l9.566 5.314m0 0a2.25 2.25 0 103.935 2.186 2.25 2.25 0 00-3.935-2.186zm0-12.814a2.25 2.25 0 103.933-2.185 2.25 2.25 0 00-3.933 2.185z"/>
+            </svg>
+            <span data-i18n="shareBtnText">Share Solvia</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Two-Tone Horizontal Divider Bar (Left 50% #D97706 Gold, Right 50% #0D9488 Teal, Height 6px) -->
+    <div class="h-[6px] w-full grid grid-cols-2" aria-hidden="true">
+      <div class="bg-[#D97706]"></div>
+      <div class="bg-[#0D9488]"></div>
+    </div>
+
+    <!-- Lower Deep Navy Hero Panel -->
+    <div class="bg-[#0F294A] text-white px-5 py-10 sm:py-16">
+      <div class="max-w-4xl mx-auto">
+        <div class="inline-flex items-center px-3.5 py-1.5 rounded-full bg-white/10 border border-white/15 text-[#F59E0B] text-xs font-bold tracking-wide">
+          AKS ENTERPRISES • Digital &amp; Financial Hub
+        </div>
+
+        <h1 class="font-heading text-3xl sm:text-5xl font-extrabold leading-tight mt-4" data-i18n="heroTitle">
+          Smart Solutions, One Trusted Destination.
+        </h1>
+
+        <p class="text-slate-200 text-sm sm:text-base leading-relaxed mt-4 max-w-2xl" data-i18n="heroSubtitle">
+          Fast, reliable MPOnline, CSC, Banking, Insurance, Loans, Travel Booking, and Website &amp; App Development services under one roof in Govindgarh, Rewa.
+        </p>
+
+        <!-- Two Equal-Height Stacked Action Buttons on Mobile / Side-by-Side on Desktop -->
+        <div class="mt-8 grid grid-cols-1 sm:grid-cols-2 gap-3.5 max-w-2xl">
+          <!-- Button 1: Warm Gold Enquiry & Booking (Call SVG Icon + Two Clean Lines -> WhatsApp Chat) -->
+          <a href="https://wa.me/917804872610?text=Hello%20Solvia%2C%20I%20want%20to%20book%20a%20service" target="_blank" rel="noopener noreferrer" class="min-h-[64px] flex items-center justify-center gap-3.5 px-5 py-3.5 rounded-xl bg-[#D97706] hover:bg-[#F59E0B] text-white shadow-lg transition">
+            <svg class="w-6 h-6 text-white shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z"/>
+            </svg>
+            <div class="text-left leading-tight">
+              <span class="block text-xs font-semibold text-amber-100" data-i18n="heroBtnEnquiryLine1">Enquiry &amp; Booking</span>
+              <span class="block text-base font-heading font-extrabold text-white whitespace-nowrap mt-0.5">+91 78048 72610</span>
+            </div>
+          </a>
+
+          <!-- Button 2: Vibrant Teal Help & Support (WhatsApp SVG Icon, No "WhatsApp" word, Hidden number) -->
+          <a href="https://wa.me/919630115035?text=Hello%20Solvia%20Support%2C%20I%20need%20assistance" target="_blank" rel="noopener noreferrer" class="min-h-[64px] flex items-center justify-center gap-3 px-6 py-3.5 rounded-xl bg-[#0D9488] hover:bg-[#14B8A6] text-white shadow-lg transition">
+            <svg class="w-6 h-6 text-[#25D366] bg-white rounded-full p-0.5 shrink-0" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0012.04 2zm5.82 14.01c-.24.68-1.41 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.17-4.94-4.36-.14-.19-1.18-1.57-1.18-2.99 0-1.42.75-2.12 1.01-2.41.27-.29.58-.36.77-.36h.55c.18 0 .42-.07.65.49.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.19-.14.31-.29.48l-.43.5c-.14.14-.3.3-.13.59.17.29.75 1.23 1.61 2 1.1.98 2.04 1.29 2.33 1.43.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.39-.24.65-.14.27.1 1.69.8 1.98.94.29.14.48.22.55.34.07.12.07.7-.17 1.38z"/>
+            </svg>
+            <span class="font-heading font-bold text-base text-white whitespace-nowrap" data-i18n="heroBtnSupport">Help &amp; Support</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- UPGRADE 1: LIVE ACTIVE FORMS & SARKARI YOJANA BOARD -->
+  <section id="schemes" class="py-12 sm:py-16 bg-white border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
+        <div>
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-50 border border-amber-200 text-[#D97706] text-xs font-heading font-bold uppercase tracking-wider">
+            <span class="w-2 h-2 rounded-full bg-[#D97706] animate-ping"></span>
+            <span data-i18n="schemesBadge">Live Counter Updates</span>
+          </div>
+          <h2 class="font-heading font-extrabold text-2xl sm:text-3xl text-[#0F294A] mt-2" data-i18n="schemesHeading">Active Online Forms &amp; Sarkari Yojana</h2>
+        </div>
+        <p class="text-xs sm:text-sm text-slate-600 max-w-md" data-i18n="schemesSub">
+          Apply quickly from home or visit our Govindgarh counter with required documents.
+        </p>
+      </div>
+
+      <div id="schemesGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+    </div>
+  </section>
+
+  <!-- 4. COMPLETE SERVICE PORTFOLIO SECTION -->
+  <section id="services" class="py-14 sm:py-20 max-w-7xl mx-auto px-4 sm:px-6">
+    <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-8">
+      <div>
+        <span class="text-xs font-heading font-bold uppercase tracking-widest text-[#0D9488]" data-i18n="servicesEyebrow">Complete Service Portfolio</span>
+        <h2 class="font-heading font-extrabold text-2xl sm:text-4xl text-[#0F294A] mt-1" data-i18n="servicesHeading">All Online, Finance &amp; Digital Services</h2>
+      </div>
+
+      <!-- Live Search Input -->
+      <div class="w-full md:w-80 relative">
+        <input type="text" id="serviceSearch" oninput="filterServices()" placeholder="Search PAN, Loan, Insurance, Website..." class="w-full pl-10 pr-4 py-3 rounded-xl border border-slate-300 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-[#0D9488]" />
+        <svg class="w-4 h-4 text-slate-400 absolute left-3.5 top-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35m0 0A7.5 7.5 0 104.5 4.5a7.5 7.5 0 0012.15 12.15z"/></svg>
+      </div>
+    </div>
+
+    <!-- Category Filter Tabs -->
+    <div class="flex flex-wrap gap-2 mb-8" id="categoryTabs">
+      <button type="button" onclick="setCategory('all', this)" class="cat-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-heading font-bold bg-[#0F294A] text-white transition cursor-pointer" data-i18n="tabAll">All</button>
+      <button type="button" onclick="setCategory('online', this)" class="cat-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-heading font-bold bg-white text-slate-700 border border-slate-200 hover:border-[#0D9488] transition cursor-pointer" data-i18n="tabOnline">MPOnline &amp; CSC</button>
+      <button type="button" onclick="setCategory('banking', this)" class="cat-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-heading font-bold bg-white text-slate-700 border border-slate-200 hover:border-[#0D9488] transition cursor-pointer" data-i18n="tabBanking">Banking &amp; Finance</button>
+      <button type="button" onclick="setCategory('insurance', this)" class="cat-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-heading font-bold bg-white text-slate-700 border border-slate-200 hover:border-[#0D9488] transition cursor-pointer" data-i18n="tabInsurance">Insurance &amp; Loans</button>
+      <button type="button" onclick="setCategory('travel', this)" class="cat-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-heading font-bold bg-white text-slate-700 border border-slate-200 hover:border-[#0D9488] transition cursor-pointer" data-i18n="tabTravel">Travel &amp; Digital</button>
+      <button type="button" onclick="setCategory('webdev', this)" class="cat-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-heading font-bold bg-white text-slate-700 border border-slate-200 hover:border-[#0D9488] transition cursor-pointer" data-i18n="tabWebDev">Website &amp; App Dev</button>
+    </div>
+
+    <!-- Service Cards Grid -->
+    <div id="servicesGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5"></div>
+  </section>
+
+  <!-- UPGRADE 2: INTERACTIVE LOAN EMI CALCULATOR -->
+  <section id="emi-calculator" class="py-14 sm:py-20 bg-[#0F294A] text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+        <!-- Left Controls -->
+        <div class="lg:col-span-7">
+          <span class="text-xs font-heading font-bold uppercase tracking-widest text-[#14B8A6]" data-i18n="emiEyebrow">Finance &amp; Loan Planner</span>
+          <h2 class="font-heading font-extrabold text-2xl sm:text-4xl text-white mt-1" data-i18n="emiHeading">Instant Loan EMI Calculator</h2>
+          <p class="text-sm text-slate-300 mt-2 max-w-xl" data-i18n="emiSub">
+            Plan your Personal, Business, or Mudra Loan monthly installment before applying at Solvia.
+          </p>
+
+          <!-- Quick Loan Presets -->
+          <div class="flex flex-wrap gap-2 mt-5">
+            <button type="button" onclick="setLoanPreset(50000, 12, 12)" class="px-3 py-1.5 rounded-lg bg-white/10 hover:bg-[#0D9488] text-xs font-heading font-bold transition cursor-pointer">₹50,000 • 1 Yr</button>
+            <button type="button" onclick="setLoanPreset(100000, 12, 24)" class="px-3 py-1.5 rounded-lg bg-white/10 hover:bg-[#0D9488] text-xs font-heading font-bold transition cursor-pointer">₹1,00,000 • 2 Yrs</button>
+            <button type="button" onclick="setLoanPreset(300000, 11.5, 36)" class="px-3 py-1.5 rounded-lg bg-white/10 hover:bg-[#0D9488] text-xs font-heading font-bold transition cursor-pointer">₹3,00,000 • 3 Yrs</button>
+            <button type="button" onclick="setLoanPreset(500000, 11, 48)" class="px-3 py-1.5 rounded-lg bg-white/10 hover:bg-[#0D9488] text-xs font-heading font-bold transition cursor-pointer">₹5,00,000 • 4 Yrs</button>
+          </div>
+
+          <div class="mt-6 space-y-5 bg-white/5 border border-white/10 rounded-2xl p-5 sm:p-6">
+            <!-- Loan Amount Slider -->
+            <div>
+              <div class="flex justify-between text-xs sm:text-sm font-bold mb-2">
+                <span class="text-slate-200" data-i18n="emiAmountLabel">Loan Amount</span>
+                <span id="emiAmountVal" class="font-heading text-[#F59E0B]">₹1,00,000</span>
+              </div>
+              <input type="range" id="emiAmount" min="10000" max="1000000" step="5000" value="100000" oninput="calculateLoanEMI()" class="w-full accent-amber-500 cursor-pointer" />
+              <div class="flex justify-between text-[11px] text-slate-400 mt-1">
+                <span>₹10,000</span>
+                <span>₹10,00,000</span>
+              </div>
+            </div>
+
+            <!-- Interest Rate Slider -->
+            <div>
+              <div class="flex justify-between text-xs sm:text-sm font-bold mb-2">
+                <span class="text-slate-200" data-i18n="emiRateLabel">Interest Rate (p.a.)</span>
+                <span id="emiRateVal" class="font-heading text-[#14B8A6]">12%</span>
+              </div>
+              <input type="range" id="emiRate" min="8" max="24" step="0.5" value="12" oninput="calculateLoanEMI()" class="w-full accent-teal-500 cursor-pointer" />
+              <div class="flex justify-between text-[11px] text-slate-400 mt-1">
+                <span>8%</span>
+                <span>24%</span>
+              </div>
+            </div>
+
+            <!-- Tenure Slider -->
+            <div>
+              <div class="flex justify-between text-xs sm:text-sm font-bold mb-2">
+                <span class="text-slate-200" data-i18n="emiTenureLabel">Tenure (Months)</span>
+                <span id="emiTenureVal" class="font-heading text-white">24 Months</span>
+              </div>
+              <input type="range" id="emiTenure" min="6" max="60" step="6" value="24" oninput="calculateLoanEMI()" class="w-full accent-amber-500 cursor-pointer" />
+              <div class="flex justify-between text-[11px] text-slate-400 mt-1">
+                <span>6 Months</span>
+                <span>60 Months</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Result Card -->
+        <div class="lg:col-span-5 bg-white text-slate-800 rounded-3xl p-6 sm:p-8 shadow-2xl border-t-4 border-[#D97706]">
+          <p class="text-xs font-heading font-bold uppercase tracking-wider text-[#0D9488]" data-i18n="emiResultTitle">Estimated Monthly EMI</p>
+          <div id="emiMonthlyDisplay" class="font-heading font-extrabold text-4xl sm:text-5xl text-[#0F294A] mt-2">₹4,707</div>
+
+          <div class="mt-6 space-y-3 pt-5 border-t border-slate-200 text-sm">
+            <div class="flex justify-between">
+              <span class="text-slate-500" data-i18n="emiPrincipalRow">Principal Amount</span>
+              <span id="emiPrincipalDisplay" class="font-bold text-[#0F294A]">₹1,00,000</span>
+            </div>
+            <div class="flex justify-between">
+              <span class="text-slate-500" data-i18n="emiInterestRow">Total Interest</span>
+              <span id="emiInterestDisplay" class="font-bold text-[#D97706]">₹12,976</span>
+            </div>
+            <div class="flex justify-between pt-2 border-t border-slate-100">
+              <span class="font-bold text-[#0F294A]" data-i18n="emiTotalRow">Total Payable</span>
+              <span id="emiTotalDisplay" class="font-heading font-extrabold text-[#0D9488]">₹1,12,976</span>
+            </div>
+          </div>
+
+          <a id="emiApplyLink" href="https://wa.me/917804872610?text=Hello%20Solvia%2C%20I%20want%20to%20enquire%20about%20a%20Loan" target="_blank" rel="noopener noreferrer" class="mt-6 w-full inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl bg-[#D97706] hover:bg-[#F59E0B] text-white font-heading font-bold text-sm shadow-md transition">
+            <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z"/>
+            </svg>
+            <span data-i18n="emiApplyBtn">Apply for This Loan →</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. INTERACTIVE DOCUMENT CHECKLIST SECTION -->
+  <section id="checklist" class="py-14 sm:py-20 bg-white border-y border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        <!-- Left Selector & Direct Enquiry Box -->
+        <div class="lg:col-span-5">
+          <span class="text-xs font-heading font-bold uppercase tracking-widest text-[#D97706]" data-i18n="checkEyebrow">Save Time at Counter</span>
+          <h2 class="font-heading font-extrabold text-2xl sm:text-3xl text-[#0F294A] mt-1" data-i18n="checkHeading">Required Document Checklist</h2>
+          <p class="text-sm text-slate-600 mt-3 leading-relaxed" data-i18n="checkDesc">
+            Select a service below to verify required documents before visiting our Govindgarh center, or copy the checklist in one click.
+          </p>
+
+          <label for="checklistServiceSelect" class="block text-xs font-heading font-bold uppercase text-[#0F294A] mt-6 mb-2" data-i18n="chooseServiceLabel">Choose Service</label>
+          <select id="checklistServiceSelect" onchange="renderChecklist()" class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-[#F8FAFC] text-sm font-semibold text-[#0F294A] focus:outline-none focus:ring-2 focus:ring-[#0D9488]">
+            <option value="pan">PAN Card (New / Correction)</option>
+            <option value="certificate">Income / Caste / Domicile Certificate</option>
+            <option value="banking">Bank Account &amp; AEPS KYC</option>
+            <option value="loan">Personal / Business Loan</option>
+            <option value="insurance">Vehicle / Health Insurance</option>
+            <option value="passport">Passport Application</option>
+          </select>
+
+          <div class="mt-6 p-4 rounded-2xl bg-[#0F294A] text-white space-y-3">
+            <a href="https://wa.me/917804872610?text=Hello%20Solvia%2C%20I%20would%20like%20to%20enquire%20about%20a%20service" target="_blank" rel="noopener noreferrer" class="flex items-center gap-2.5 text-xs sm:text-sm font-bold text-white hover:text-amber-300 transition">
+              <svg class="w-4 h-4 text-[#D97706] shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z"/>
+              </svg>
+              <span><span data-i18n="checkEnquiryPrefix">Enquiry &amp; Booking:</span> <span class="whitespace-nowrap">+91 78048 72610</span></span>
+            </a>
+
+            <a href="https://wa.me/919630115035?text=Hello%20Solvia%20Support%2C%20I%20need%20assistance" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-[#0D9488] hover:bg-[#14B8A6] text-white font-heading font-bold text-xs transition">
+              <svg class="w-4 h-4 text-[#25D366] bg-white rounded-full p-0.5 shrink-0" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0012.04 2zm5.82 14.01c-.24.68-1.41 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.17-4.94-4.36-.14-.19-1.18-1.57-1.18-2.99 0-1.42.75-2.12 1.01-2.41.27-.29.58-.36.77-.36h.55c.18 0 .42-.07.65.49.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.19-.14.31-.29.48l-.43.5c-.14.14-.3.3-.13.59.17.29.75 1.23 1.61 2 1.1.98 2.04 1.29 2.33 1.43.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.39-.24.65-.14.27.1 1.69.8 1.98.94.29.14.48.22.55.34.07.12.07.7-.17 1.38z"/>
+              </svg>
+              <span data-i18n="supportBtnText">Help &amp; Support</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Interactive Checklist Card -->
+        <div class="lg:col-span-7 bg-[#F8FAFC] rounded-2xl border border-slate-200 p-6 sm:p-8 shadow-xs">
+          <div class="flex flex-wrap items-center justify-between gap-3 mb-4">
+            <h3 id="checklistTitle" class="font-heading font-bold text-lg text-[#0F294A]">PAN Card (New / Correction)</h3>
+            <button type="button" onclick="copyChecklistToClipboard()" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-white hover:bg-slate-100 border border-slate-300 text-[#0F294A] font-heading font-bold text-xs transition cursor-pointer">
+              <svg class="w-3.5 h-3.5 text-[#0D9488]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"/></svg>
+              <span data-i18n="copyChecklistBtn">Copy Checklist</span>
+            </button>
+          </div>
+
+          <!-- Progress Bar -->
+          <div class="mb-5">
+            <div class="flex justify-between text-xs font-semibold text-slate-600 mb-1.5">
+              <span data-i18n="docsReadyLabel">Documents Ready</span>
+              <span id="checklistProgressText">0 of 0 checked</span>
+            </div>
+            <div class="w-full h-2.5 rounded-full bg-slate-200 overflow-hidden">
+              <div id="checklistProgressBar" class="h-full bg-[#0D9488] transition-all duration-300" style="width: 0%"></div>
+            </div>
+          </div>
+
+          <ul id="checklistItems" class="space-y-3"></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. QUICK SERVICE BOOKING FORM & CONTACT DESK -->
+  <section id="booking" class="py-14 sm:py-20 max-w-7xl mx-auto px-4 sm:px-6">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+      <!-- Left Contact & Office Cards -->
+      <div class="lg:col-span-5 space-y-4">
+        <div>
+          <span class="text-xs font-heading font-bold uppercase tracking-widest text-[#0D9488]" data-i18n="contactEyebrow">Connect With Us</span>
+          <h2 class="font-heading font-extrabold text-2xl sm:text-3xl text-[#0F294A] mt-1" data-i18n="contactHeading">Quick Booking &amp; Contact Desk</h2>
+          <p class="text-sm text-slate-600 mt-2" data-i18n="contactSub">
+            Book your service online or tap directly to connect with our Govindgarh center.
+          </p>
+        </div>
+
+        <!-- Enquiry & Booking Card (Call SVG icon -> WhatsApp Chat on +91 78048 72610) -->
+        <div class="p-4 rounded-2xl bg-white border border-slate-200 shadow-xs flex items-start gap-4">
+          <div class="w-11 h-11 rounded-xl bg-[#D97706] text-white flex items-center justify-center shrink-0">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z"/>
+            </svg>
+          </div>
+          <div>
+            <p class="font-heading font-bold text-sm text-[#0F294A]" data-i18n="deskEnquiryTitle">Enquiry &amp; Booking</p>
+            <a href="https://wa.me/917804872610?text=Hello%20Solvia%2C%20I%20want%20to%20book%20a%20service" target="_blank" rel="noopener noreferrer" class="inline-block text-base font-extrabold text-[#0D9488] hover:underline mt-0.5 whitespace-nowrap">+91 78048 72610</a>
+            <p class="text-xs text-slate-500 mt-0.5" data-i18n="deskEnquiryNote">Tap number for instant booking &amp; service enquiry</p>
+          </div>
+        </div>
+
+        <!-- Help & Support Card (WhatsApp SVG icon, No "WhatsApp" word, Hidden support number) -->
+        <div class="p-4 rounded-2xl bg-white border border-slate-200 shadow-xs flex items-start gap-4">
+          <div class="w-11 h-11 rounded-xl bg-[#0D9488] text-white flex items-center justify-center shrink-0">
+            <svg class="w-6 h-6 text-[#25D366] bg-white rounded-full p-0.5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0012.04 2zm5.82 14.01c-.24.68-1.41 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.17-4.94-4.36-.14-.19-1.18-1.57-1.18-2.99 0-1.42.75-2.12 1.01-2.41.27-.29.58-.36.77-.36h.55c.18 0 .42-.07.65.49.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.19-.14.31-.29.48l-.43.5c-.14.14-.3.3-.13.59.17.29.75 1.23 1.61 2 1.1.98 2.04 1.29 2.33 1.43.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.39-.24.65-.14.27.1 1.69.8 1.98.94.29.14.48.22.55.34.07.12.07.7-.17 1.38z"/>
+            </svg>
+          </div>
+          <div>
+            <p class="font-heading font-bold text-sm text-[#0F294A]" data-i18n="supportBtnText">Help &amp; Support</p>
+            <a href="https://wa.me/919630115035?text=Hello%20Solvia%20Support%2C%20I%20need%20assistance" target="_blank" rel="noopener noreferrer" class="mt-1.5 inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-[#0D9488] hover:bg-[#0F294A] text-white font-heading font-bold text-xs transition">
+              <svg class="w-4 h-4 text-[#25D366] bg-white rounded-full p-0.5 shrink-0" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0012.04 2zm5.82 14.01c-.24.68-1.41 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.17-4.94-4.36-.14-.19-1.18-1.57-1.18-2.99 0-1.42.75-2.12 1.01-2.41.27-.29.58-.36.77-.36h.55c.18 0 .42-.07.65.49.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.19-.14.31-.29.48l-.43.5c-.14.14-.3.3-.13.59.17.29.75 1.23 1.61 2 1.1.98 2.04 1.29 2.33 1.43.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.39-.24.65-.14.27.1 1.69.8 1.98.94.29.14.48.22.55.34.07.12.07.7-.17 1.38z"/>
+              </svg>
+              <span data-i18n="supportBtnText">Help &amp; Support</span>
+            </a>
+            <p class="text-xs text-slate-500 mt-1.5" data-i18n="deskSupportNote">Customer assistance &amp; status updates</p>
+          </div>
+        </div>
+
+        <!-- Office Card -->
+        <div class="p-4 rounded-2xl bg-white border border-slate-200 shadow-xs flex items-start gap-4">
+          <div class="w-11 h-11 rounded-xl bg-[#0F294A] text-white flex items-center justify-center shrink-0">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+          </div>
+          <div>
+            <p class="font-heading font-bold text-sm text-[#0F294A]" data-i18n="officeTitle">Office Location</p>
+            <p class="text-sm font-semibold text-slate-700 mt-0.5">Govindgarh, Rewa (M.P.)</p>
+            <div class="mt-2 flex flex-wrap items-center gap-3">
+              <a href="https://www.google.com/maps/search/?api=1&query=Govindgarh,+Rewa,+Madhya+Pradesh" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-xs font-heading font-bold text-[#D97706] hover:underline">
+                <span data-i18n="getDirectionsBtn">Get Directions ↗</span>
+              </a>
+              <span class="text-slate-300">|</span>
+              <a href="https://aksempires.com" target="_blank" rel="noopener noreferrer" class="text-xs font-bold text-[#0D9488] hover:underline">aksempires.com</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Interactive Booking Form -->
+      <div class="lg:col-span-7 bg-white rounded-3xl border border-slate-200 p-6 sm:p-8 shadow-xs">
+        <h3 class="font-heading font-extrabold text-xl text-[#0F294A]" data-i18n="formHeading">Send Service Booking Details</h3>
+        <p class="text-xs sm:text-sm text-slate-600 mt-1" data-i18n="formSub">
+          Fill in your details below to validate and send your booking request directly to +91 78048 72610.
+        </p>
+
+        <!-- Instant Confirmation Banner inside Form -->
+        <div id="bookingConfirmationBox" class="hidden mt-5 p-4 rounded-2xl bg-teal-50 border border-[#0D9488]/40 text-slate-800">
+          <div class="flex items-start justify-between gap-3">
+            <div>
+              <p class="font-heading font-bold text-sm text-[#0F294A]" id="confirmSummaryTitle">Booking Request Ready!</p>
+              <p class="text-xs text-slate-600 mt-1" id="confirmSummaryText"></p>
+            </div>
+            <a id="confirmDirectLink" href="https://wa.me/917804872610?text=Hello%20Solvia%2C%20I%20want%20to%20book%20a%20service" target="_blank" rel="noopener noreferrer" class="shrink-0 inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-[#D97706] hover:bg-[#F59E0B] text-white font-heading font-bold text-xs transition">
+              <span>Send Now →</span>
+            </a>
+          </div>
+        </div>
+
+        <form id="bookingForm" onsubmit="handleBookingFormSubmit(event)" class="mt-6 space-y-4">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label for="custName" class="block text-xs font-heading font-bold text-[#0F294A] mb-1.5" data-i18n="labelName">Full Name *</label>
+              <input type="text" id="custName" required placeholder="Enter your full name" class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-[#F8FAFC] text-sm focus:outline-none focus:ring-2 focus:ring-[#0D9488]" />
+            </div>
+            <div>
+              <label for="custPhone" class="block text-xs font-heading font-bold text-[#0F294A] mb-1.5" data-i18n="labelPhone">Mobile Number *</label>
+              <input type="tel" id="custPhone" required pattern="[0-9+\s-]{10,15}" placeholder="10-digit mobile number" class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-[#F8FAFC] text-sm focus:outline-none focus:ring-2 focus:ring-[#0D9488]" />
+            </div>
+          </div>
+
+          <div>
+            <label for="custService" class="block text-xs font-heading font-bold text-[#0F294A] mb-1.5" data-i18n="labelService">Select Service *</label>
+            <select id="custService" class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-[#F8FAFC] text-sm font-medium focus:outline-none focus:ring-2 focus:ring-[#0D9488]">
+              <option value="MPOnline & CSC Services">MPOnline &amp; CSC Services</option>
+              <option value="PAN Card / Voter ID / Passport">PAN Card / Voter ID / Passport</option>
+              <option value="Banking, AEPS & Money Transfer">Banking, AEPS &amp; Money Transfer</option>
+              <option value="Vehicle / Health / Life Insurance">Vehicle / Health / Life Insurance</option>
+              <option value="Personal / Business / Mudra Loan">Personal / Business / Mudra Loan</option>
+              <option value="Train / Flight / Bus / Cab Booking">Train / Flight / Bus / Cab Booking</option>
+              <option value="Website & App Development">Website &amp; App Development</option>
+              <option value="MSME Udyam / Gumasta / GST">MSME Udyam / Gumasta / GST</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="custNotes" class="block text-xs font-heading font-bold text-[#0F294A] mb-1.5" data-i18n="labelNotes">Additional Notes (Optional)</label>
+            <textarea id="custNotes" rows="3" placeholder="Preferred date, time, or query details..." class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-[#F8FAFC] text-sm focus:outline-none focus:ring-2 focus:ring-[#0D9488]"></textarea>
+          </div>
+
+          <div class="pt-2 flex flex-col sm:flex-row gap-3">
+            <button type="submit" class="flex-1 inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-[#D97706] hover:bg-[#F59E0B] text-white font-heading font-bold text-sm shadow-sm transition cursor-pointer">
+              <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z"/>
+              </svg>
+              <span data-i18n="submitBookingBtn">Send to Enquiry &amp; Booking (+91 78048 72610)</span>
+            </button>
+
+            <a href="https://wa.me/919630115035?text=Hello%20Solvia%20Support%2C%20I%20need%20assistance" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl bg-[#0D9488] hover:bg-[#14B8A6] text-white font-heading font-bold text-sm shadow-sm transition">
+              <svg class="w-5 h-5 text-[#25D366] bg-white rounded-full p-0.5 shrink-0" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0012.04 2zm5.82 14.01c-.24.68-1.41 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.17-4.94-4.36-.14-.19-1.18-1.57-1.18-2.99 0-1.42.75-2.12 1.01-2.41.27-.29.58-.36.77-.36h.55c.18 0 .42-.07.65.49.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.19-.14.31-.29.48l-.43.5c-.14.14-.3.3-.13.59.17.29.75 1.23 1.61 2 1.1.98 2.04 1.29 2.33 1.43.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.39-.24.65-.14.27.1 1.69.8 1.98.94.29.14.48.22.55.34.07.12.07.7-.17 1.38z"/>
+              </svg>
+              <span data-i18n="supportBtnText">Help &amp; Support</span>
+            </a>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- UPGRADE 5: CUSTOMER REVIEWS & QUICK FAQ SECTION -->
+  <section id="faq" class="py-14 sm:py-20 bg-white border-t border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+        <!-- Left: Local Customer Reviews -->
+        <div class="lg:col-span-6 space-y-4">
+          <span class="text-xs font-heading font-bold uppercase tracking-widest text-[#D97706]" data-i18n="reviewsEyebrow">Trusted in Govindgarh, Rewa</span>
+          <h2 class="font-heading font-extrabold text-2xl sm:text-3xl text-[#0F294A]" data-i18n="reviewsHeading">What Our Customers Say</h2>
+
+          <div class="space-y-4 pt-2">
+            <div class="p-5 rounded-2xl bg-[#F8FAFC] border border-slate-200">
+              <div class="flex items-center justify-between">
+                <div class="text-amber-500 text-sm font-bold">★★★★★</div>
+                <span class="text-[11px] font-heading font-bold text-[#0D9488] uppercase">PAN &amp; MPOnline</span>
+              </div>
+              <p class="text-xs sm:text-sm text-slate-700 mt-2 leading-relaxed">
+                "Mera PAN card correction aur Samagra e-KYC bahut hi tezi se aur bina kisi pareshani ke ho gaya. Staff ka behavior bahut helpful hai."
+              </p>
+              <p class="font-heading font-bold text-xs text-[#0F294A] mt-3">— Rajesh Tiwari, Govindgarh</p>
+            </div>
+
+            <div class="p-5 rounded-2xl bg-[#F8FAFC] border border-slate-200">
+              <div class="flex items-center justify-between">
+                <div class="text-amber-500 text-sm font-bold">★★★★★</div>
+                <span class="text-[11px] font-heading font-bold text-[#0D9488] uppercase">Vehicle Insurance</span>
+              </div>
+              <p class="text-xs sm:text-sm text-slate-700 mt-2 leading-relaxed">
+                "Car aur bike dono ka insurance renewal 5 minute mein ho gaya aur policy PDF turant mil gayi. Best service center in Rewa area."
+              </p>
+              <p class="font-heading font-bold text-xs text-[#0F294A] mt-3">— Ankit Patel, Rewa (M.P.)</p>
+            </div>
+
+            <div class="p-5 rounded-2xl bg-[#F8FAFC] border border-slate-200">
+              <div class="flex items-center justify-between">
+                <div class="text-amber-500 text-sm font-bold">★★★★★</div>
+                <span class="text-[11px] font-heading font-bold text-[#0D9488] uppercase">Website &amp; MSME</span>
+              </div>
+              <p class="text-xs sm:text-sm text-slate-700 mt-2 leading-relaxed">
+                "Apne business ke liye Udyam registration aur website dono Solvia (AKS Enterprises) se banwayi. Professional kaam aur sahi guidance."
+              </p>
+              <p class="font-heading font-bold text-xs text-[#0F294A] mt-3">— Sandeep Gupta, Govindgarh</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Interactive FAQ Accordion -->
+        <div class="lg:col-span-6">
+          <span class="text-xs font-heading font-bold uppercase tracking-widest text-[#0D9488]" data-i18n="faqEyebrow">Common Questions</span>
+          <h2 class="font-heading font-extrabold text-2xl sm:text-3xl text-[#0F294A] mt-1" data-i18n="faqHeading">Frequently Asked Questions</h2>
+
+          <div id="faqAccordion" class="mt-6 space-y-3"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. FOOTER -->
+  <footer class="bg-[#091A30] text-white border-t-4 border-[#0D9488]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-10 grid grid-cols-1 md:grid-cols-12 gap-8">
+      <div class="md:col-span-5">
+        <div class="font-heading font-extrabold text-2xl tracking-tight">SOLVIA</div>
+        <div class="font-heading font-bold text-[10px] sm:text-xs tracking-[0.16em] text-[#14B8A6] uppercase mt-1">ONLINE • FINANCE • SERVICES</div>
+        <p class="text-xs text-slate-300 mt-3 leading-relaxed">
+          AKS ENTERPRISES | An AKS EMPIRE Venture. Your trusted one-stop destination in Govindgarh, Rewa (M.P.) for MPOnline, CSC, Banking, Insurance, Loans, Travel Booking, and Website &amp; App Development.
+        </p>
+      </div>
+
+      <div class="md:col-span-3">
+        <h4 class="font-heading font-bold text-xs uppercase tracking-wider text-[#F59E0B] mb-3" data-i18n="footerQuickLinks">Quick Links</h4>
+        <ul class="space-y-2 text-sm text-slate-300">
+          <li><a href="#services" class="hover:text-white transition" data-i18n="navServices">Services</a></li>
+          <li><a href="#checklist" class="hover:text-white transition" data-i18n="navChecklist">Document Checklist</a></li>
+          <li><a href="#booking" class="hover:text-white transition" data-i18n="navBooking">Quick Booking</a></li>
+        </ul>
+      </div>
+
+      <div class="md:col-span-4">
+        <h4 class="font-heading font-bold text-xs uppercase tracking-wider text-[#F59E0B] mb-3" data-i18n="footerReach">Reach Our Center</h4>
+        <ul class="space-y-2.5 text-sm text-slate-300">
+          <li>Govindgarh, Rewa (M.P.)</li>
+          <li>
+            <a href="https://wa.me/917804872610?text=Hello%20Solvia%2C%20I%20would%20like%20to%20enquire%20about%20a%20service" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-white font-bold hover:text-amber-300 transition">
+              <svg class="w-4 h-4 text-[#D97706] shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z"/>
+              </svg>
+              <span><span data-i18n="footerEnquiryPrefix">Enquiry &amp; Booking:</span> <span class="whitespace-nowrap">+91 78048 72610</span></span>
+            </a>
+          </li>
+          <li>
+            <a href="https://wa.me/919630115035?text=Hello%20Solvia%20Support%2C%20I%20need%20assistance" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-[#14B8A6] font-bold hover:underline">
+              <svg class="w-4 h-4 text-[#25D366] shrink-0" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0012.04 2zm5.82 14.01c-.24.68-1.41 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.17-4.94-4.36-.14-.19-1.18-1.57-1.18-2.99 0-1.42.75-2.12 1.01-2.41.27-.29.58-.36.77-.36h.55c.18 0 .42-.07.65.49.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.19-.14.31-.29.48l-.43.5c-.14.14-.3.3-.13.59.17.29.75 1.23 1.61 2 1.1.98 2.04 1.29 2.33 1.43.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.39-.24.65-.14.27.1 1.69.8 1.98.94.29.14.48.22.55.34.07.12.07.7-.17 1.38z"/>
+              </svg>
+              <span data-i18n="supportBtnText">Help &amp; Support</span>
+            </a>
+          </li>
+          <li><a href="https://aksempires.com" target="_blank" rel="noopener noreferrer" class="text-[#14B8A6] font-semibold hover:underline">aksempires.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="border-t border-white/10 py-4 px-4 text-center text-xs text-slate-400">
+      © 2026 SOLVIA — AKS ENTERPRISES | An AKS EMPIRE Venture. All Rights Reserved.
+    </div>
+  </footer>
+
+  <!-- FLOATING WHATSAPP POP-UP BUTTON (Direct Chat to +91 78048 72610 with Auto-Written Message) -->
+  <a
+    href="https://wa.me/917804872610?text=Hello%20SOLVIA%20(AKS%20Enterprises)%2C%20I%20would%20like%20to%20enquire%20%2F%20book%20a%20service.%20Please%20share%20details."
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Chat with SOLVIA on +91 78048 72610"
+    class="fixed bottom-5 right-5 z-50 group flex items-center justify-center w-14 h-14 sm:w-16 sm:h-16 rounded-full bg-[#25D366] hover:bg-[#1EBE5D] text-white shadow-2xl ring-4 ring-white transition-transform duration-200 hover:scale-105 active:scale-95"
+  >
+    <span class="absolute inline-flex h-full w-full rounded-full bg-[#25D366] opacity-30 animate-ping pointer-events-none"></span>
+    <svg class="relative w-8 h-8 sm:w-9 sm:h-9 text-white" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0012.04 2zm5.82 14.01c-.24.68-1.41 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.17-4.94-4.36-.14-.19-1.18-1.57-1.18-2.99 0-1.42.75-2.12 1.01-2.41.27-.29.58-.36.77-.36h.55c.18 0 .42-.07.65.49.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.19-.14.31-.29.48l-.43.5c-.14.14-.3.3-.13.59.17.29.75 1.23 1.61 2 1.1.98 2.04 1.29 2.33 1.43.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.39-.24.65-.14.27.1 1.69.8 1.98.94.29.14.48.22.55.34.07.12.07.7-.17 1.38z"/>
+    </svg>
+  </a>
+
+  <script>
+    // Active Forms & Sarkari Yojana Data
+    const activeSchemesData = [
+      {
+        tag: 'MPOnline • Active',
+        title: 'Sambal Card 2.0 & e-KYC',
+        titleHi: 'संबल कार्ड 2.0 और ई-केवाईसी',
+        status: 'Registration Open',
+        statusHi: 'पंजीकरण चालू',
+        docs: 'Samagra ID, Aadhaar Card & Mobile No.'
+      },
+      {
+        tag: 'CSC • Priority',
+        title: 'Ayushman Bharat Health Card',
+        titleHi: 'आयुष्मान भारत हेल्थ कार्ड',
+        status: 'Instant Print',
+        statusHi: 'तुरंत कार्ड प्रिंट',
+        docs: 'Samagra ID & Aadhaar OTP / Biometric'
+      },
+      {
+        tag: 'Agriculture • Active',
+        title: 'PM Kisan e-KYC & Land Seeding',
+        titleHi: 'PM किसान ई-केवाईसी और लैंड सीडिंग',
+        status: 'Open Now',
+        statusHi: 'अभी चालू है',
+        docs: 'Aadhaar Card & Bank Passbook'
+      },
+      {
+        tag: 'Govt Exams • Open',
+        title: 'MPESB / Vyapam & SSC Online Forms',
+        titleHi: 'MPESB / व्यापम और SSC ऑनलाइन फॉर्म',
+        status: 'Profile & Apply',
+        statusHi: 'प्रोफाइल और आवेदन',
+        docs: '10th/12th Marksheet, Photo & Signature'
+      },
+      {
+        tag: 'Certificates • Fast',
+        title: 'Income, Caste & Domicile Certificate',
+        titleHi: 'आय, जाति और मूल निवासी प्रमाण पत्र',
+        status: '3–7 Days Process',
+        statusHi: '3–7 दिन में प्रक्रिया',
+        docs: 'Aadhaar, Samagra & Self-Declaration'
+      },
+      {
+        tag: 'MSME • Business',
+        title: 'Udyam Registration & Gumasta License',
+        titleHi: 'उद्यम पंजीकरण और गुमास्ता लाइसेंस',
+        status: 'Same Day Filing',
+        statusHi: 'उसी दिन आवेदन',
+        docs: 'Aadhaar, PAN & Shop Details'
+      }
+    ];
+
+    // FAQ Data
+    const faqData = [
+      {
+        q: 'Can I send my documents from home to start my form or booking?',
+        qHi: 'क्या मैं घर बैठे अपने दस्तावेज़ भेजकर फॉर्म या बुकिंग शुरू करवा सकता हूँ?',
+        a: 'Yes! Tap Enquiry & Booking (+91 78048 72610) to share your service requirement and documents. Our Govindgarh team will verify them and confirm your slot.',
+        aHi: 'हाँ! Enquiry & Booking (+91 78048 72610) पर टैप करके अपनी सेवा और दस्तावेज़ भेजें। हमारी गोविंदगढ़ टीम जांच करके आपका काम शुरू कर देगी।'
+      },
+      {
+        q: 'How much time does a new PAN Card or PAN Correction take?',
+        qHi: 'नया पैन कार्ड या पैन कार्ड सुधार बनने में कितना समय लगता है?',
+        a: 'e-PAN is usually generated within 3 to 5 working days after successful e-KYC/document verification, and the physical card arrives by post in 10–15 days.',
+        aHi: 'सफल ई-केवाईसी के बाद ई-पैन आमतौर पर 3 से 5 कार्यदिवसों में आ जाता है, और फिजिकल कार्ड 10–15 दिनों में डाक द्वारा प्राप्त होता है।'
+      },
+      {
+        q: 'Do you provide instant Two-Wheeler & Four-Wheeler Insurance?',
+        qHi: 'क्या बाइक और कार का इंश्योरेंस तुरंत मिल जाता है?',
+        a: 'Yes, we compare top insurers and issue your Bike, Car, or Commercial Vehicle Insurance policy copy immediately.',
+        aHi: 'हाँ, हम प्रमुख कंपनियों के प्लान की तुलना करके आपकी बाइक, कार या कमर्शियल वाहन की पॉलिसी कॉपी तुरंत जारी करते हैं।'
+      },
+      {
+        q: 'Where is the Solvia (AKS Enterprises) center located?',
+        qHi: 'Solvia (AKS Enterprises) का केंद्र कहाँ स्थित है?',
+        a: 'Our center is located in Govindgarh, Rewa (M.P.). Tap "Get Directions" in the location section to open Google Maps navigation directly.',
+        aHi: 'हमारा केंद्र गोविंदगढ़, रीवा (म.प्र.) में स्थित है। लोकेशन सेक्शन में "Get Directions" पर टैप करके आप सीधे Google Maps से रास्ता देख सकते हैं।'
+      }
+    ];
+
+    // Complete Service Portfolio Data
+    const servicesData = [
+      {
+        category: 'online',
+        badge: 'MPOnline & CSC',
+        icon: 'M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z',
+        title: 'Government Portals & Certificates',
+        titleHi: 'सरकारी पोर्टल और प्रमाण पत्र',
+        desc: 'Income, Caste, Domicile certificates, Samagra ID, Sambal Card, and online job/exam forms.',
+        descHi: 'आय, जाति, मूल निवासी प्रमाण पत्र, समग्र आईडी, संबल कार्ड और ऑनलाइन फॉर्म सेवाएं।',
+        checklistKey: 'certificate',
+        formOption: 'MPOnline & CSC Services'
+      },
+      {
+        category: 'online',
+        badge: 'Identity & KYC',
+        icon: 'M10 6H5a2 2 0 00-2 2v9a2 2 0 002 2h14a2 2 0 002-2V8a2 2 0 00-2-2h-5m-4 0V5a2 2 0 114 0v1m-4 0a2 2 0 104 0',
+        title: 'PAN Card, Voter ID & Passport',
+        titleHi: 'पैन कार्ड, वोटर आईडी और पासपोर्ट',
+        desc: 'New PAN card, instant correction, e-KYC update, Voter ID, and Passport appointments.',
+        descHi: 'नया पैन कार्ड, सुधार, ई-केवाईसी, वोटर आईडी और पासपोर्ट अपॉइंटमेंट सेवा।',
+        checklistKey: 'pan',
+        formOption: 'PAN Card / Voter ID / Passport'
+      },
+      {
+        category: 'banking',
+        badge: 'Banking & AEPS',
+        icon: 'M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H6a3 3 0 00-3 3v8a3 3 0 003 3z',
+        title: 'Mini ATM, AEPS & Money Transfer',
+        titleHi: 'मिनी एटीएम, AEPS और मनी ट्रांसफर',
+        desc: 'Account opening, Aadhaar cash withdrawal, balance check, money transfer, and bill pay.',
+        descHi: 'बैंक खाता खोलना, आधार नकद निकासी, बैलेंस जांच, मनी ट्रांसफर और बिल भुगतान।',
+        checklistKey: 'banking',
+        formOption: 'Banking, AEPS & Money Transfer'
+      },
+      {
+        category: 'insurance',
+        badge: 'Insurance Desk',
+        icon: 'M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z',
+        title: 'Vehicle, Health & Life Insurance',
+        titleHi: 'वाहन, स्वास्थ्य और जीवन बीमा',
+        desc: 'Bike, car, commercial vehicle insurance renewal, plus family health & life protection.',
+        descHi: 'बाइक, कार, कमर्शियल वाहन बीमा नवीनीकरण तथा हेल्थ और लाइफ इंश्योरेंस।',
+        checklistKey: 'insurance',
+        formOption: 'Vehicle / Health / Life Insurance'
+      },
+      {
+        category: 'insurance',
+        badge: 'Loans & Finance',
+        icon: 'M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z',
+        title: 'Personal, Business & Mudra Loans',
+        titleHi: 'पर्सनल, बिज़नेस और मुद्रा लोन',
+        desc: 'Fast documentation and guided application support for personal, shop, and MSME loans.',
+        descHi: 'पर्सनल, दुकान विस्तार और MSME लोन के लिए दस्तावेज़ व आवेदन सहायता।',
+        checklistKey: 'loan',
+        formOption: 'Personal / Business / Mudra Loan'
+      },
+      {
+        category: 'travel',
+        badge: 'Travel Booking',
+        icon: 'M12 19l9 2-9-18-9 18 9-2zm0 0v-8',
+        title: 'Train, Flight, Bus & Cab Booking',
+        titleHi: 'ट्रेन, फ्लाइट, बस और कैब बुकिंग',
+        desc: 'Authorized IRCTC train tickets, domestic/international flights, bus tickets, and cabs.',
+        descHi: 'IRCTC ट्रेन टिकट, फ्लाइट टिकट, बस बुकिंग और लोकल/आउटस्टेशन कैब सेवा।',
+        checklistKey: 'passport',
+        formOption: 'Train / Flight / Bus / Cab Booking'
+      },
+      {
+        category: 'webdev',
+        badge: 'Website & App Dev',
+        icon: 'M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4',
+        title: 'Website & Mobile App Development',
+        titleHi: 'वेबसाइट और मोबाइल ऐप डेवलपमेंट',
+        desc: 'Custom business websites, e-commerce portals, Android apps, and digital brand setup.',
+        descHi: 'कस्टम बिज़नेस वेबसाइट, ई-कॉमर्स पोर्टल, एंड्रॉइड ऐप और डिजिटल ब्रांड सेटअप।',
+        checklistKey: 'banking',
+        formOption: 'Website & App Development'
+      },
+      {
+        category: 'travel',
+        badge: 'Business Setup',
+        icon: 'M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4',
+        title: 'MSME Udyam, Gumasta & GST',
+        titleHi: 'MSME उद्यम, गुमास्ता और GST',
+        desc: 'Complete shop registration, Udyam MSME certificate, Gumasta license, and GST filing.',
+        descHi: 'संपूर्ण दुकान पंजीकरण, उद्यम MSME प्रमाण पत्र, गुमास्ता लाइसेंस और GST सहायता।',
+        checklistKey: 'loan',
+        formOption: 'MSME Udyam / Gumasta / GST'
+      }
+    ];
+
+    // Interactive Document Checklist Data
+    const checklistData = {
+      pan: {
+        title: 'PAN Card (New / Correction)',
+        items: [
+          'Aadhaar Card (with updated Date of Birth & Address)',
+          '2 Recent Passport Size Color Photographs',
+          'Active Mobile Number (for OTP verification)',
+          'Email ID (for e-PAN delivery)',
+          'Old PAN Copy / Supporting Proof (if applying for correction)'
+        ]
+      },
+      certificate: {
+        title: 'Income / Caste / Domicile Certificate',
+        items: [
+          'Aadhaar Card & Samagra Family ID',
+          'Passport Size Photo & Self-Declaration Form',
+          'Previous Caste / Land / School Record (for Caste Certificate)',
+          'Active Mobile Number'
+        ]
+      },
+      banking: {
+        title: 'Bank Account & AEPS KYC',
+        items: [
+          'Original Aadhaar Card (linked with Mobile Number)',
+          'PAN Card Copy',
+          '2 Recent Passport Size Photographs',
+          'Nominee Name & Date of Birth Details'
+        ]
+      },
+      loan: {
+        title: 'Personal / Business Loan',
+        items: [
+          'Aadhaar Card & PAN Card',
+          'Last 6 Months Bank Statement',
+          '2 Passport Size Photographs',
+          'Business Proof / Udyam Certificate / Salary Slip'
+        ]
+      },
+      insurance: {
+        title: 'Vehicle / Health Insurance',
+        items: [
+          'Vehicle RC Copy (for Bike/Car/Commercial Insurance)',
+          'Previous Insurance Policy Copy (if available)',
+          'Aadhaar Card & PAN Card of Owner',
+          'Active Mobile Number & Email ID'
+        ]
+      },
+      passport: {
+        title: 'Passport Application',
+        items: [
+          'Aadhaar Card & PAN Card / Voter ID',
+          '10th Marksheet (for ECNR category)',
+          'Birth Certificate (if born after 26/01/1989 without 10th marksheet)',
+          'Active Mobile Number & Email ID'
+        ]
+      }
+    };
+
+    let activeCategory = 'all';
+    let currentLang = 'en';
+
+    const i18nDict = {
+      en: {
+        topEnquiryLabel: 'Enquiry & Booking:',
+        navSchemes: 'Active Forms',
+        navServices: 'Services',
+        navEmi: 'EMI Calculator',
+        navChecklist: 'Checklist',
+        navFaq: 'Reviews & FAQ',
+        navBooking: 'Quick Booking',
+        navBookBtn: 'Book Service',
+        shareBtnText: 'Share Solvia',
+        schemesBadge: 'Live Counter Updates',
+        schemesHeading: 'Active Online Forms & Sarkari Yojana',
+        schemesSub: 'Apply quickly from home or visit our Govindgarh counter with required documents.',
+        emiEyebrow: 'Finance & Loan Planner',
+        emiHeading: 'Instant Loan EMI Calculator',
+        emiSub: 'Plan your Personal, Business, or Mudra Loan monthly installment before applying at Solvia.',
+        emiAmountLabel: 'Loan Amount',
+        emiRateLabel: 'Interest Rate (p.a.)',
+        emiTenureLabel: 'Tenure (Months)',
+        emiResultTitle: 'Estimated Monthly EMI',
+        emiPrincipalRow: 'Principal Amount',
+        emiInterestRow: 'Total Interest',
+        emiTotalRow: 'Total Payable',
+        emiApplyBtn: 'Apply for This Loan →',
+        getDirectionsBtn: 'Get Directions ↗',
+        reviewsEyebrow: 'Trusted in Govindgarh, Rewa',
+        reviewsHeading: 'What Our Customers Say',
+        faqEyebrow: 'Common Questions',
+        faqHeading: 'Frequently Asked Questions',
+        heroTitle: 'Smart Solutions, One Trusted Destination.',
+        heroSubtitle: 'Fast, reliable MPOnline, CSC, Banking, Insurance, Loans, Travel Booking, and Website & App Development services under one roof in Govindgarh, Rewa.',
+        heroBtnEnquiryLine1: 'Enquiry & Booking',
+        heroBtnSupport: 'Help & Support',
+        servicesEyebrow: 'Complete Service Portfolio',
+        servicesHeading: 'All Online, Finance & Digital Services',
+        tabAll: 'All',
+        tabOnline: 'MPOnline & CSC',
+        tabBanking: 'Banking & Finance',
+        tabInsurance: 'Insurance & Loans',
+        tabTravel: 'Travel & Digital',
+        tabWebDev: 'Website & App Dev',
+        checkEyebrow: 'Save Time at Counter',
+        checkHeading: 'Required Document Checklist',
+        checkDesc: 'Select a service below to verify required documents before visiting our Govindgarh center, or copy the checklist in one click.',
+        chooseServiceLabel: 'Choose Service',
+        checkEnquiryPrefix: 'Enquiry & Booking:',
+        supportBtnText: 'Help & Support',
+        copyChecklistBtn: 'Copy Checklist',
+        docsReadyLabel: 'Documents Ready',
+        contactEyebrow: 'Connect With Us',
+        contactHeading: 'Quick Booking & Contact Desk',
+        contactSub: 'Book your service online or tap directly to connect with our Govindgarh center.',
+        deskEnquiryTitle: 'Enquiry & Booking',
+        deskEnquiryNote: 'Tap number for instant booking & service enquiry',
+        deskSupportNote: 'Customer assistance & status updates',
+        officeTitle: 'Office Location',
+        formHeading: 'Send Service Booking Details',
+        formSub: 'Fill in your details below to validate and send your booking request directly to +91 78048 72610.',
+        labelName: 'Full Name *',
+        labelPhone: 'Mobile Number *',
+        labelService: 'Select Service *',
+        labelNotes: 'Additional Notes (Optional)',
+        submitBookingBtn: 'Send to Enquiry & Booking (+91 78048 72610)',
+        footerQuickLinks: 'Quick Links',
+        footerReach: 'Reach Our Center',
+        footerEnquiryPrefix: 'Enquiry & Booking:'
+      },
+      hi: {
+        topEnquiryLabel: 'पूछताछ और बुकिंग:',
+        navSchemes: 'चालू फॉर्म',
+        navServices: 'सेवाएं',
+        navEmi: 'EMI कैलकुलेटर',
+        navChecklist: 'दस्तावेज़ सूची',
+        navFaq: 'रिव्यू और FAQ',
+        navBooking: 'त्वरित बुकिंग',
+        navBookBtn: 'सेवा बुक करें',
+        shareBtnText: 'शेयर करें',
+        schemesBadge: 'लाइव काउंटर अपडेट',
+        schemesHeading: 'चालू ऑनलाइन फॉर्म और सरकारी योजनाएं',
+        schemesSub: 'घर बैठे आवेदन शुरू करें या आवश्यक दस्तावेज़ों के साथ हमारे गोविंदगढ़ केंद्र आएं।',
+        emiEyebrow: 'फाइनेंस और लोन प्लानर',
+        emiHeading: 'तुरंत लोन EMI कैलकुलेटर',
+        emiSub: 'आवेदन करने से पहले अपने पर्सनल, बिज़नेस या मुद्रा लोन की मासिक किस्त की गणना करें।',
+        emiAmountLabel: 'लोन राशि',
+        emiRateLabel: 'ब्याज दर (वार्षिक)',
+        emiTenureLabel: 'अवधि (महीने)',
+        emiResultTitle: 'अनुमानित मासिक EMI',
+        emiPrincipalRow: 'मूल लोन राशि',
+        emiInterestRow: 'कुल ब्याज',
+        emiTotalRow: 'कुल देय राशि',
+        emiApplyBtn: 'इस लोन के लिए आवेदन करें →',
+        getDirectionsBtn: 'रास्ता देखें ↗',
+        reviewsEyebrow: 'गोविंदगढ़, रीवा का भरोसेमंद केंद्र',
+        reviewsHeading: 'हमारे ग्राहकों के अनुभव',
+        faqEyebrow: 'सामान्य प्रश्न',
+        faqHeading: 'अक्सर पूछे जाने वाले सवाल',
+        heroTitle: 'स्मार्ट समाधान, एक भरोसेमंद स्थान।',
+        heroSubtitle: 'गोविंदगढ़, रीवा में एक ही छत के नीचे तेज़ और विश्वसनीय MPOnline, CSC, बैंकिंग, इंश्योरेंस, लोन, ट्रैवल बुकिंग और वेबसाइट व ऐप डेवलपमेंट सेवाएं।',
+        heroBtnEnquiryLine1: 'पूछताछ और बुकिंग',
+        heroBtnSupport: 'हेल्प और सपोर्ट',
+        servicesEyebrow: 'संपूर्ण सेवा सूची',
+        servicesHeading: 'सभी ऑनलाइन, फाइनेंस और डिजिटल सेवाएं',
+        tabAll: 'सभी',
+        tabOnline: 'MPOnline और CSC',
+        tabBanking: 'बैंकिंग और फाइनेंस',
+        tabInsurance: 'इंश्योरेंस और लोन',
+        tabTravel: 'ट्रैवल और डिजिटल',
+        tabWebDev: 'वेबसाइट और ऐप डेवलपमेंट',
+        checkEyebrow: 'काउंटर पर समय बचाएं',
+        checkHeading: 'आवश्यक दस्तावेज़ चेकलिस्ट',
+        checkDesc: 'हमारे गोविंदगढ़ केंद्र आने से पहले ज़रूरी दस्तावेज़ देखने के लिए नीचे सेवा चुनें या एक क्लिक में सूची कॉपी करें।',
+        chooseServiceLabel: 'सेवा चुनें',
+        checkEnquiryPrefix: 'पूछताछ और बुकिंग:',
+        supportBtnText: 'हेल्प और सपोर्ट',
+        copyChecklistBtn: 'सूची कॉपी करें',
+        docsReadyLabel: 'तैयार दस्तावेज़',
+        contactEyebrow: 'हमसे जुड़ें',
+        contactHeading: 'त्वरित बुकिंग और संपर्क डेस्क',
+        contactSub: 'अपनी सेवा ऑनलाइन बुक करें या सीधे हमारे गोविंदगढ़ केंद्र से जुड़ें।',
+        deskEnquiryTitle: 'पूछताछ और बुकिंग',
+        deskEnquiryNote: 'तुरंत बुकिंग और सेवा पूछताछ के लिए नंबर पर टैप करें',
+        deskSupportNote: 'ग्राहक सहायता और स्टेटस अपडेट',
+        officeTitle: 'केंद्र का पता',
+        formHeading: 'सेवा बुकिंग विवरण भेजें',
+        formSub: 'अपना बुकिंग अनुरोध सीधे +91 78048 72610 पर भेजने के लिए नीचे विवरण भरें।',
+        labelName: 'पूरा नाम *',
+        labelPhone: 'मोबाइल नंबर *',
+        labelService: 'सेवा चुनें *',
+        labelNotes: 'अतिरिक्त जानकारी (वैकल्पिक)',
+        submitBookingBtn: '+91 78048 72610 पर बुकिंग भेजें',
+        footerQuickLinks: 'त्वरित लिंक',
+        footerReach: 'हमारा केंद्र',
+        footerEnquiryPrefix: 'पूछताछ और बुकिंग:'
+      }
+    };
+
+    function showToast(message) {
+      const banner = document.getElementById('toastBanner');
+      const msgEl = document.getElementById('toastMessage');
+      msgEl.textContent = message;
+      banner.classList.remove('hidden');
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => {
+        banner.classList.add('hidden');
+      }, 4000);
+    }
+
+    function toggleLanguage() {
+      currentLang = currentLang === 'en' ? 'hi' : 'en';
+      const dict = i18nDict[currentLang];
+      document.querySelectorAll('[data-i18n]').forEach((el) => {
+        const key = el.getAttribute('data-i18n');
+        if (dict[key]) {
+          el.textContent = dict[key];
+        }
+      });
+      document.getElementById('langToggleBtn').textContent = currentLang === 'en' ? 'हिन्दी' : 'English';
+      renderActiveSchemes();
+      filterServices();
+      renderFAQ();
+      updateLiveShopStatus();
+      showToast(currentLang === 'hi' ? 'भाषा हिन्दी में बदल दी गई है।' : 'Language switched to English.');
+    }
+
+    // Render Active Forms & Schemes
+    function renderActiveSchemes() {
+      const grid = document.getElementById('schemesGrid');
+      if (!grid) return;
+      grid.innerHTML = activeSchemesData
+        .map((item) => {
+          const title = currentLang === 'hi' ? item.titleHi : item.title;
+          const status = currentLang === 'hi' ? item.statusHi : item.status;
+          const cta = currentLang === 'hi' ? 'फॉर्म भरवाएं →' : 'Apply / Enquire →';
+          const waText = encodeURIComponent(`Hello Solvia, I want to apply for ${item.title}`);
+
+          return `
+            <div class="p-4 rounded-2xl bg-[#F8FAFC] border border-slate-200 hover:border-[#0D9488] transition flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between gap-2">
+                  <span class="text-[11px] font-heading font-bold text-[#0D9488] uppercase">${item.tag}</span>
+                  <span class="px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-800 text-[11px] font-bold">${status}</span>
+                </div>
+                <h3 class="font-heading font-bold text-base text-[#0F294A] mt-2">${title}</h3>
+                <p class="text-xs text-slate-500 mt-1">Docs: ${item.docs}</p>
+              </div>
+              <div class="mt-4 pt-3 border-t border-slate-200/80 flex items-center justify-between">
+                <span class="text-[11px] font-semibold text-slate-500">Govindgarh Counter</span>
+                <a href="https://wa.me/917804872610?text=${waText}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-xs font-heading font-bold text-[#D97706] hover:text-[#0F294A] transition">
+                  <span>${cta}</span>
+                </a>
+              </div>
+            </div>
+          `;
+        })
+        .join('');
+    }
+
+    // Loan EMI Calculator Logic
+    function formatINR(num) {
+      return '₹' + Math.round(num).toLocaleString('en-IN');
+    }
+
+    function setLoanPreset(amount, rate, tenure) {
+      document.getElementById('emiAmount').value = amount;
+      document.getElementById('emiRate').value = rate;
+      document.getElementById('emiTenure').value = tenure;
+      calculateLoanEMI();
+    }
+
+    function calculateLoanEMI() {
+      const P = parseFloat(document.getElementById('emiAmount').value);
+      const annualRate = parseFloat(document.getElementById('emiRate').value);
+      const N = parseInt(document.getElementById('emiTenure').value, 10);
+
+      const r = annualRate / 12 / 100;
+      const emi = r === 0 ? P / N : (P * r * Math.pow(1 + r, N)) / (Math.pow(1 + r, N) - 1);
+      const totalPayable = emi * N;
+      const totalInterest = totalPayable - P;
+
+      document.getElementById('emiAmountVal').textContent = formatINR(P);
+      document.getElementById('emiRateVal').textContent = `${annualRate}%`;
+      document.getElementById('emiTenureVal').textContent = `${N} Months`;
+
+      document.getElementById('emiMonthlyDisplay').textContent = formatINR(emi);
+      document.getElementById('emiPrincipalDisplay').textContent = formatINR(P);
+      document.getElementById('emiInterestDisplay').textContent = formatINR(totalInterest);
+      document.getElementById('emiTotalDisplay').textContent = formatINR(totalPayable);
+
+      const loanMsg = encodeURIComponent(
+        `Hello Solvia, I want to enquire about a Loan:\n• Amount: ${formatINR(P)}\n• Tenure: ${N} Months\n• Est. EMI: ${formatINR(emi)}/month`
+      );
+      document.getElementById('emiApplyLink').href = `https://wa.me/917804872610?text=${loanMsg}`;
+    }
+
+    // Helper to get current IST hours and minutes accurately
+    function getCurrentISTMinutes() {
+      try {
+        const parts = new Intl.DateTimeFormat('en-GB', {
+          timeZone: 'Asia/Kolkata',
+          hour: '2-digit',
+          minute: '2-digit',
+          hour12: false
+        }).formatToParts(new Date());
+        const hourPart = parts.find((p) => p.type === 'hour');
+        const minutePart = parts.find((p) => p.type === 'minute');
+        const hours = parseInt(hourPart ? hourPart.value : '0', 10) % 24;
+        const minutes = parseInt(minutePart ? minutePart.value : '0', 10);
+        return hours * 60 + minutes;
+      } catch (e) {
+        const now = new Date();
+        const utcMs = now.getTime() + now.getTimezoneOffset() * 60000;
+        const istDate = new Date(utcMs + 5.5 * 3600000);
+        return istDate.getHours() * 60 + istDate.getMinutes();
+      }
+    }
+
+    // Live Shop Status in IST (10:00 AM - 6:00 PM)
+    function updateLiveShopStatus() {
+      const mins = getCurrentISTMinutes();
+      const isOpen = mins >= 600 && mins < 1080; // 10:00 AM (600) to 6:00 PM (1080)
+
+      const badge = document.getElementById('liveShopStatusBadge');
+      const dot = document.getElementById('liveShopStatusDot');
+      const text = document.getElementById('liveShopStatusText');
+      if (!badge || !dot || !text) return;
+
+      if (isOpen) {
+        badge.className = 'inline-flex items-center gap-2 px-3.5 py-2 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-800 text-xs font-bold';
+        dot.className = 'w-2 h-2 rounded-full bg-emerald-500 animate-pulse';
+        text.textContent = currentLang === 'hi' ? 'Open Now • सुबह 10:00 – शाम 6:00' : 'Open Now • 10:00 AM – 6:00 PM';
+      } else {
+        badge.className = 'inline-flex items-center gap-2 px-3.5 py-2 rounded-full bg-amber-50 border border-amber-200 text-amber-900 text-xs font-bold';
+        dot.className = 'w-2 h-2 rounded-full bg-amber-500';
+        text.textContent = currentLang === 'hi' ? 'Open at 10:00 AM (सुबह 10:00 बजे खुलेगा)' : 'Open at 10:00 AM';
+      }
+    }
+
+    // Share Solvia Center Card
+    function shareSolviaCard() {
+      const shareUrl = 'https://aksempires.github.io/Solvia/';
+      const shareText = 'SOLVIA — Online • Finance • Services (AKS Enterprises)\nGovindgarh, Rewa (M.P.)\nEnquiry & Booking: +91 78048 72610\nLink: ' + shareUrl;
+      if (navigator.share) {
+        navigator.share({
+          title: 'SOLVIA — Online • Finance • Services',
+          text: shareText,
+          url: shareUrl
+        }).catch(() => {});
+        return;
+      }
+      const tempArea = document.createElement('textarea');
+      tempArea.value = shareText;
+      tempArea.style.position = 'fixed';
+      tempArea.style.opacity = '0';
+      document.body.appendChild(tempArea);
+      tempArea.select();
+      try {
+        document.execCommand('copy');
+        showToast(currentLang === 'hi' ? 'Solvia की जानकारी कॉपी हो गई है, अब शेयर करें!' : 'Solvia contact card copied — ready to share!');
+      } catch (e) {
+        showToast('Enquiry & Booking: +91 78048 72610');
+      }
+      document.body.removeChild(tempArea);
+    }
+
+    // Render Interactive FAQ Accordion
+    function renderFAQ() {
+      const container = document.getElementById('faqAccordion');
+      if (!container) return;
+      container.innerHTML = faqData
+        .map((item, idx) => {
+          const q = currentLang === 'hi' ? item.qHi : item.q;
+          const a = currentLang === 'hi' ? item.aHi : item.a;
+          return `
+            <div class="rounded-2xl border border-slate-200 bg-[#F8FAFC] overflow-hidden">
+              <button type="button" onclick="toggleFaqItem(${idx})" class="w-full px-5 py-4 text-left flex items-center justify-between gap-3 font-heading font-bold text-xs sm:text-sm text-[#0F294A] hover:bg-slate-100/70 transition cursor-pointer">
+                <span>${q}</span>
+                <span id="faqIcon_${idx}" class="text-[#0D9488] text-lg font-extrabold shrink-0">${idx === 0 ? '−' : '+'}</span>
+              </button>
+              <div id="faqBody_${idx}" class="${idx === 0 ? '' : 'hidden'} px-5 pb-4 text-xs sm:text-sm text-slate-600 leading-relaxed border-t border-slate-200/60 pt-3">
+                ${a}
+              </div>
+            </div>
+          `;
+        })
+        .join('');
+    }
+
+    function toggleFaqItem(idx) {
+      const body = document.getElementById(`faqBody_${idx}`);
+      const icon = document.getElementById(`faqIcon_${idx}`);
+      const isHidden = body.classList.contains('hidden');
+      body.classList.toggle('hidden');
+      icon.textContent = isHidden ? '−' : '+';
+    }
+
+    function setCategory(category, btnEl) {
+      activeCategory = category;
+      document.querySelectorAll('.cat-btn').forEach((btn) => {
+        btn.classList.remove('bg-[#0F294A]', 'text-white');
+        btn.classList.add('bg-white', 'text-slate-700', 'border', 'border-slate-200');
+      });
+      btnEl.classList.remove('bg-white', 'text-slate-700', 'border', 'border-slate-200');
+      btnEl.classList.add('bg-[#0F294A]', 'text-white');
+      filterServices();
+    }
+
+    function selectServiceForBooking(serviceOption) {
+      const selectEl = document.getElementById('custService');
+      if (selectEl) {
+        selectEl.value = serviceOption;
+      }
+      document.getElementById('booking').scrollIntoView({ behavior: 'smooth' });
+      showToast(currentLang === 'hi' ? `चयनित सेवा: ${serviceOption}` : `Selected for booking: ${serviceOption}`);
+    }
+
+    function filterServices() {
+      const query = document.getElementById('serviceSearch').value.trim().toLowerCase();
+      const grid = document.getElementById('servicesGrid');
+
+      const filtered = servicesData.filter((srv) => {
+        const matchesCat = activeCategory === 'all' || srv.category === activeCategory;
+        const matchesSearch =
+          !query ||
+          srv.title.toLowerCase().includes(query) ||
+          srv.titleHi.toLowerCase().includes(query) ||
+          srv.desc.toLowerCase().includes(query) ||
+          srv.badge.toLowerCase().includes(query);
+        return matchesCat && matchesSearch;
+      });
+
+      if (filtered.length === 0) {
+        grid.innerHTML = `<div class="col-span-full text-center py-10 bg-white rounded-2xl border border-slate-200 text-slate-500 text-sm">No matching service found. Tap Enquiry &amp; Booking at <a href="https://wa.me/917804872610?text=Hello%20Solvia%2C%20I%20would%20like%20to%20enquire%20about%20a%20service" target="_blank" rel="noopener noreferrer" class="font-bold text-[#0F294A] underline whitespace-nowrap">+91 78048 72610</a>.</div>`;
+        return;
+      }
+
+      grid.innerHTML = filtered
+        .map((srv) => {
+          const displayTitle = currentLang === 'hi' ? srv.titleHi : srv.title;
+          const displayDesc = currentLang === 'hi' ? srv.descHi : srv.desc;
+          const actionLabel = currentLang === 'hi' ? 'बुक / पूछताछ' : 'Book / Enquire';
+          const docsLabel = currentLang === 'hi' ? 'दस्तावेज़ →' : 'Docs →';
+
+          return `
+            <div class="bg-white rounded-2xl border border-slate-200 p-5 shadow-xs hover:shadow-md hover:border-[#0D9488]/60 transition flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between gap-2">
+                  <span class="inline-block px-2.5 py-1 rounded-lg bg-[#F8FAFC] border border-slate-200 text-[11px] font-heading font-bold text-[#0D9488] uppercase tracking-wide">${srv.badge}</span>
+                  <span class="w-8 h-8 rounded-lg bg-[#0F294A]/5 text-[#0F294A] flex items-center justify-center shrink-0">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="${srv.icon}"/></svg>
+                  </span>
+                </div>
+                <h3 class="font-heading font-bold text-base text-[#0F294A] mt-3 leading-snug">${displayTitle}</h3>
+                <p class="text-xs text-slate-600 mt-2 leading-relaxed">${displayDesc}</p>
+              </div>
+              <div class="mt-5 pt-3.5 border-t border-slate-100 flex items-center justify-between gap-2">
+                <button type="button" onclick="jumpToChecklist('${srv.checklistKey}')" class="text-xs font-heading font-bold text-[#0F294A] hover:text-[#0D9488] transition cursor-pointer">
+                  ${docsLabel}
+                </button>
+                <button type="button" onclick="selectServiceForBooking('${srv.formOption}')" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-[#D97706]/10 hover:bg-[#D97706] text-[#D97706] hover:text-white font-heading font-bold text-xs transition whitespace-nowrap cursor-pointer">
+                  <span>${actionLabel}</span>
+                </button>
+              </div>
+            </div>
+          `;
+        })
+        .join('');
+    }
+
+    function jumpToChecklist(key) {
+      const select = document.getElementById('checklistServiceSelect');
+      select.value = key;
+      renderChecklist();
+      document.getElementById('checklist').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function renderChecklist() {
+      const key = document.getElementById('checklistServiceSelect').value;
+      const data = checklistData[key];
+      document.getElementById('checklistTitle').textContent = data.title;
+
+      const listEl = document.getElementById('checklistItems');
+      listEl.innerHTML = data.items
+        .map(
+          (item, idx) => `
+          <li class="flex items-start gap-3 p-3.5 rounded-xl bg-white border border-slate-200 hover:border-[#0D9488]/60 transition">
+            <input type="checkbox" id="chk_${key}_${idx}" onchange="updateChecklistProgress()" class="mt-0.5 w-4 h-4 accent-teal-600 rounded cursor-pointer" />
+            <label for="chk_${key}_${idx}" class="text-xs sm:text-sm text-slate-700 font-medium leading-snug cursor-pointer select-none">${item}</label>
+          </li>
+        `
+        )
+        .join('');
+
+      updateChecklistProgress();
+    }
+
+    function updateChecklistProgress() {
+      const checkboxes = document.querySelectorAll('#checklistItems input[type="checkbox"]');
+      const checked = Array.from(checkboxes).filter((cb) => cb.checked).length;
+      const total = checkboxes.length;
+      const pct = total ? Math.round((checked / total) * 100) : 0;
+
+      document.getElementById('checklistProgressText').textContent = `${checked} of ${total} checked`;
+      document.getElementById('checklistProgressBar').style.width = `${pct}%`;
+    }
+
+    function copyChecklistToClipboard() {
+      const key = document.getElementById('checklistServiceSelect').value;
+      const data = checklistData[key];
+      const text = `SOLVIA (AKS Enterprises) — ${data.title} Document Checklist:\n` +
+        data.items.map((item, i) => `${i + 1}. ${item}`).join('\n') +
+        `\n\nEnquiry & Booking: +91 78048 72610 | Govindgarh, Rewa (M.P.)`;
+
+      const tempArea = document.createElement('textarea');
+      tempArea.value = text;
+      tempArea.style.position = 'fixed';
+      tempArea.style.opacity = '0';
+      document.body.appendChild(tempArea);
+      tempArea.select();
+      try {
+        document.execCommand('copy');
+        showToast(currentLang === 'hi' ? 'दस्तावेज़ सूची कॉपी हो गई है!' : 'Document checklist copied to clipboard!');
+      } catch (err) {
+        showToast('Could not copy checklist automatically.');
+      }
+      document.body.removeChild(tempArea);
+    }
+
+    function handleBookingFormSubmit(event) {
+      event.preventDefault();
+      const name = document.getElementById('custName').value.trim();
+      const phone = document.getElementById('custPhone').value.trim();
+      const service = document.getElementById('custService').value;
+      const notes = document.getElementById('custNotes').value.trim();
+
+      if (!name || !phone) {
+        showToast(currentLang === 'hi' ? 'कृपया नाम और मोबाइल नंबर भरें।' : 'Please enter your name and mobile number.');
+        return;
+      }
+
+      const formattedMsg = `Hello Solvia (AKS Enterprises), I would like to book a service:\n• Name: ${name}\n• Mobile: ${phone}\n• Service: ${service}${notes ? `\n• Notes: ${notes}` : ''}`;
+      const bookingUrl = `https://wa.me/917804872610?text=${encodeURIComponent(formattedMsg)}`;
+
+      const confirmBox = document.getElementById('bookingConfirmationBox');
+      const confirmTitle = document.getElementById('confirmSummaryTitle');
+      const confirmText = document.getElementById('confirmSummaryText');
+      const directLink = document.getElementById('confirmDirectLink');
+
+      confirmTitle.textContent = currentLang === 'hi' ? 'बुकिंग विवरण तैयार है!' : 'Booking Details Confirmed!';
+      confirmText.textContent = `${name} (${phone}) — ${service}`;
+      directLink.href = bookingUrl;
+      confirmBox.classList.remove('hidden');
+
+      const link = document.createElement('a');
+      link.href = bookingUrl;
+      link.target = '_blank';
+      link.rel = 'noopener noreferrer';
+      link.style.display = 'none';
+      document.body.appendChild(link);
+      link.click();
+      document.body.removeChild(link);
+
+      showToast(currentLang === 'hi' ? '+91 78048 72610 पर बुकिंग अनुरोध भेजा जा रहा है...' : 'Opening Enquiry & Booking (+91 78048 72610)...');
+    }
+
+    window.addEventListener('DOMContentLoaded', () => {
+      updateLiveShopStatus();
+      setInterval(updateLiveShopStatus, 30000);
+      renderActiveSchemes();
+      filterServices();
+      calculateLoanEMI();
+      renderChecklist();
+      renderFAQ();
+    });
+  </script>
+</body>
+</html>
