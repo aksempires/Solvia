@@ -1,0 +1,447 @@
+{
+  "updatedAt": 1798198979808,
+  "brand": {
+    "name": "SOLVIA",
+    "subtitle": "ONLINE • FINANCE • SERVICES",
+    "logo": "assets/solvia-logo.png",
+    "headerCtaText": "Book Service",
+    "headerCtaLink": "#contact"
+  },
+  "menu": [
+    {
+      "label": "Services",
+      "href": "#services",
+      "visible": true,
+      "i18n": "navServices"
+    },
+    {
+      "label": "About Us",
+      "href": "#about",
+      "visible": true,
+      "i18n": "navAbout"
+    },
+    {
+      "label": "EMI Planner",
+      "href": "#emi",
+      "visible": true,
+      "i18n": "navEmi"
+    },
+    {
+      "label": "Documents",
+      "href": "#checklist",
+      "visible": true,
+      "i18n": "navDocs"
+    },
+    {
+      "label": "Our Team",
+      "href": "#team",
+      "visible": true,
+      "i18n": "navTeam"
+    },
+    {
+      "label": "Our Units",
+      "href": "#units",
+      "visible": true,
+      "i18n": "navUnits"
+    },
+    {
+      "label": "Contact",
+      "href": "#contact",
+      "visible": true,
+      "i18n": "navContact"
+    }
+  ],
+  "hero": {
+    "kicker": "AKS ENTERPRISES • AN AKS EMPIRE VENTURE",
+    "titleLine1": "Smart Digital,",
+    "titleLine2": "Finance &",
+    "titleHighlight": "Online Hub.",
+    "description": "Your trusted one-stop center in Govindgarh, Rewa (M.P.) for MPOnline, CSC, PAN & Passport, Banking, Insurance, Loans, Travel Booking, and Digital Solutions — by AKS ENTERPRISES, An AKS EMPIRE Venture.",
+    "primaryBtnText": "Explore Services",
+    "primaryBtnLink": "#services",
+    "secondaryBtnText": "Document Checklist",
+    "secondaryBtnLink": "#checklist",
+    "mainImage": "assets/solvia-logo.png",
+    "cardBadge": "FLAGSHIP SERVICE HUB • AKS ENTERPRISES",
+    "cardFoot": "Open at 10:00 AM • Govindgarh, Rewa (M.P.)",
+    "metrics": [
+      {
+        "val": "50+",
+        "label": "Digital Services"
+      },
+      {
+        "val": "Instant",
+        "label": "e-KYC & Support"
+      },
+      {
+        "val": "Govindgarh",
+        "label": "Rewa, M.P."
+      }
+    ]
+  },
+  "servicesSection": {
+    "kicker": "COMPLETE SERVICE PORTFOLIO",
+    "titlePlain": "All Online, Finance &",
+    "titleEm": "Digital Services",
+    "description": "Search any service, verify required documents in one tap, or send an instant booking request on WhatsApp."
+  },
+  "services": [
+    {
+      "id": "mponline",
+      "category": "MPOnline & CSC",
+      "tag": "MPONLINE & CSC",
+      "title": "Government Portals & Certificates",
+      "description": "Income, Caste, Domicile certificates, Samagra ID, Sambal Card, and online job/exam forms.",
+      "icon": "📄",
+      "image": "",
+      "checklistId": "certificates"
+    },
+    {
+      "id": "pan",
+      "category": "MPOnline & CSC",
+      "tag": "IDENTITY & KYC",
+      "title": "PAN Card, Voter ID & Passport",
+      "description": "New PAN card, instant correction, e-KYC update, Voter ID, and Passport appointments.",
+      "icon": "🪪",
+      "image": "",
+      "checklistId": "pan"
+    },
+    {
+      "id": "banking",
+      "category": "Banking & Finance",
+      "tag": "BANKING & AEPS",
+      "title": "AEPS Cash, Money Transfer & Bills",
+      "description": "Aadhaar cash withdrawal, instant domestic money transfer, electricity, FASTag & utility bill payments.",
+      "icon": "🏦",
+      "image": "",
+      "checklistId": "banking"
+    },
+    {
+      "id": "insurance",
+      "category": "Insurance & Loans",
+      "tag": "INSURANCE",
+      "title": "Vehicle, Health & Life Insurance",
+      "description": "Instant 2-wheeler & 4-wheeler renewal with PDF policy, plus family health and term protection.",
+      "icon": "🛡️",
+      "image": "",
+      "checklistId": "insurance"
+    },
+    {
+      "id": "loans",
+      "category": "Insurance & Loans",
+      "tag": "LOANS & CREDIT",
+      "title": "Personal, Business & Mudra Loans",
+      "description": "Complete eligibility check, documentation assistance, and transparent EMI planning for quick approval.",
+      "icon": "💼",
+      "image": "",
+      "checklistId": "loan"
+    },
+    {
+      "id": "travel",
+      "category": "Travel & Digital",
+      "tag": "TRAVEL DESK",
+      "title": "Train, Flight & Cab Booking",
+      "description": "IRCTC rail tickets, flight booking, hotel reservations, and SAFAR intercity taxi dispatch.",
+      "icon": "✈️",
+      "image": "",
+      "checklistId": "travel"
+    },
+    {
+      "id": "webdev",
+      "category": "Website & App Dev",
+      "tag": "DIGITAL GROWTH",
+      "title": "Business Website, QR Menu & MSME",
+      "description": "Udyam MSME registration, Google Business setup, QR ordering menus, and custom websites via Kreon.",
+      "icon": "💻",
+      "image": "",
+      "checklistId": "msme"
+    }
+  ],
+  "about": {
+    "enabled": true,
+    "kicker": "ABOUT SOLVIA • AN AKS EMPIRE VENTURE",
+    "titlePlain": "One Reliable Counter.",
+    "titleEm": "Zero Hassle.",
+    "description1": "SOLVIA is the flagship physical digital, financial, and travel service center of AKS ENTERPRISES — An AKS EMPIRE Venture, located in Ward No. 09, Govindgarh, District Rewa (Madhya Pradesh).",
+    "description2": "Whether it is MPOnline/CSC certificates, PAN & Passport applications, AEPS banking, insurance renewals, business loans, or travel & digital solutions — we deliver fast turnaround with clear fees and personal guidance.",
+    "image": "assets/solvia-logo.png",
+    "highlights": [
+      {
+        "title": "Authorized Desk",
+        "text": "MPOnline, CSC & financial support"
+      },
+      {
+        "title": "Fast Processing",
+        "text": "Same-day digital receipt & tracking"
+      },
+      {
+        "title": "AKS Empire Backed",
+        "text": "AKS ENTERPRISES • An AKS EMPIRE Venture"
+      }
+    ]
+  },
+  "emi": {
+    "enabled": true,
+    "kicker": "FINANCE & LOAN PLANNER",
+    "title": "Instant Loan EMI Calculator",
+    "description": "Plan your Personal, Business, or Mudra Loan monthly installment before applying at Solvia (AKS Enterprises).",
+    "defaultAmount": 100000,
+    "defaultRate": 12,
+    "defaultMonths": 24,
+    "presets": [
+      {
+        "label": "₹50,000 • 1 Yr",
+        "amount": 50000,
+        "rate": 12,
+        "months": 12
+      },
+      {
+        "label": "₹1,00,000 • 2 Yrs",
+        "amount": 100000,
+        "rate": 12,
+        "months": 24
+      },
+      {
+        "label": "₹3,00,000 • 3 Yrs",
+        "amount": 300000,
+        "rate": 12,
+        "months": 36
+      },
+      {
+        "label": "₹5,00,000 • 4 Yrs",
+        "amount": 500000,
+        "rate": 11.5,
+        "months": 48
+      }
+    ]
+  },
+  "checklists": [
+    {
+      "id": "pan",
+      "title": "PAN Card (New / Correction)",
+      "items": [
+        "Aadhaar Card (with linked mobile number for instant e-KYC)",
+        "2 Recent Passport Size Photographs",
+        "Active Mobile Number & Email ID",
+        "Old PAN Copy / Supporting Proof (for correction only)"
+      ]
+    },
+    {
+      "id": "certificates",
+      "title": "Income / Caste / Domicile Certificate",
+      "items": [
+        "Aadhaar Card of Applicant (and Parent for minors)",
+        "Samagra ID (Family & Member ID)",
+        "Passport Size Photograph & Mobile Number",
+        "Self-Declaration / Affidavit (prepared at center)"
+      ]
+    },
+    {
+      "id": "banking",
+      "title": "Banking, AEPS Cash & Bill Payments",
+      "items": [
+        "Aadhaar-Linked Bank Account Details (for AEPS cash withdrawal)",
+        "Registered Mobile Number (for OTP / receipt SMS)",
+        "Beneficiary Account Number & IFSC Code (for money transfer)",
+        "Electricity IVRS / Consumer ID or Vehicle Number (for bill & FASTag)"
+      ]
+    },
+    {
+      "id": "loan",
+      "title": "Personal / Business / Mudra Loan",
+      "items": [
+        "Aadhaar Card & PAN Card",
+        "Last 6 Months Bank Statement",
+        "Income Proof / ITR or Udyam Registration (for Business)",
+        "2 Passport Size Photos & Address Proof"
+      ]
+    },
+    {
+      "id": "insurance",
+      "title": "Vehicle / Health Insurance Renewal",
+      "items": [
+        "Vehicle RC Copy (Registration Certificate)",
+        "Previous Insurance Policy Copy (if available)",
+        "Owner Aadhaar / PAN & Mobile Number",
+        "Vehicle Photos (only if policy is expired)"
+      ]
+    },
+    {
+      "id": "travel",
+      "title": "Train, Flight & Cab Travel Booking",
+      "items": [
+        "Passenger Full Name, Age & Gender (as per Govt. ID)",
+        "Valid Photo ID Proof (Aadhaar / Voter ID / Passport)",
+        "Travel Date, Boarding & Destination Details",
+        "Active Mobile Number for E-Ticket / PNR & Driver Dispatch"
+      ]
+    },
+    {
+      "id": "msme",
+      "title": "Udyam MSME & Business Website",
+      "items": [
+        "Aadhaar Card & PAN Card of Proprietor",
+        "Bank Account Details (IFSC & Account No.)",
+        "Business Name, Address & Service List",
+        "Logo / Shop Photos (optional)"
+      ]
+    }
+  ],
+  "unitsSection": {
+    "kicker": "AKS EMPIRE • ONE EMPIRE, INFINITE SOLUTION",
+    "titlePlain": "Our",
+    "titleEm": "Units",
+    "description": "Unified Ecosystem of Trusted Services — spanning digital services, financial solutions, technology, living, and travel under AKS EMPIRE.",
+    "parentBadge": "AKS EMPIRE • PARENT GROUP HUB",
+    "parentName": "AKS EMPIRE",
+    "parentSub": "ONE EMPIRE, INFINITE SOLUTION",
+    "divisions": [
+      "AKS Enterprises",
+      "AKS Technology",
+      "AKS Financial Services",
+      "AKS Home Connect",
+      "AKS Lifestyle & Services"
+    ],
+    "parentDesc": "AKS Enterprises (Solvia), AKS Technology (Kreon), AKS Financial Services (Artham), AKS Home Connect (Roomzy), and AKS Lifestyle & Services (Safar & Homecraft) — united under one trusted parent group.",
+    "parentDomain": "aksempire.com",
+    "parentUrl": "https://aksempires.github.io/Aks/"
+  },
+  "units": [
+    {
+      "name": "SOLVIA",
+      "division": "AKS ENTERPRISES",
+      "subtitle": "DIGITAL • FINANCIAL • TRAVEL • ALL SERVICES",
+      "shortTag": "Main Shop • All Services",
+      "description": "Main physical center for MPOnline, CSC, Banking, AEPS, Insurance, Loans, Travel Booking & Digital Services.",
+      "link": "",
+      "logo": "assets/solvia-logo.png",
+      "flagship": true,
+      "badgeText": "FLAGSHIP SHOP",
+      "footerNote": "Current Center • Govindgarh, Rewa"
+    },
+    {
+      "name": "KREON",
+      "division": "AKS TECHNOLOGY",
+      "subtitle": "SMART TECH SOLUTIONS (ONLINE • ALL INDIA)",
+      "shortTag": "Smart Tech",
+      "description": "Custom websites, mobile apps, QR menus, business software & digital automation across Rewa and All India.",
+      "link": "https://aksempires.github.io/Kreon/",
+      "logo": "",
+      "flagship": false
+    },
+    {
+      "name": "ARTHAM",
+      "division": "AKS FINANCIAL SERVICES",
+      "subtitle": "INSURANCE • INVESTMENT • LOAN (ALL INDIA)",
+      "shortTag": "Finance & Loans",
+      "description": "Personal, business & MSME loans, insurance advisory, and SIP planning across Rewa and All India.",
+      "link": "https://aksempires.github.io/Artham/",
+      "logo": "",
+      "flagship": false
+    },
+    {
+      "name": "ROOMZY",
+      "division": "AKS HOME CONNECT",
+      "subtitle": "ROOM RENT & PG SERVICES",
+      "shortTag": "Room Rent & PG",
+      "description": "Verified rooms and comfortable PG stays for students, professionals & families in Govindgarh and Rewa.",
+      "link": "https://aksempires.github.io/Roomzy/",
+      "logo": "",
+      "flagship": false
+    },
+    {
+      "name": "SAFAR",
+      "division": "AKS LIFESTYLE & SERVICES",
+      "subtitle": "TRAVEL • CAR RENTALS & TAXI",
+      "shortTag": "Travel & Cabs",
+      "description": "Local rides, outstation cabs, wedding cars & reliable station/airport pickups from Govindgarh & Rewa.",
+      "link": "https://aksempires.github.io/Safar/",
+      "logo": "",
+      "flagship": false
+    },
+    {
+      "name": "HOMECRAFT",
+      "division": "AKS LIFESTYLE & SERVICES",
+      "subtitle": "INTERIORS • TILES • RAILINGS • PAINTING",
+      "shortTag": "Home & Interiors",
+      "description": "Complete home interiors, tile fitting, stainless steel & glass railings, and professional painting in Rewa.",
+      "link": "https://aksempires.github.io/Homecraft/",
+      "logo": "",
+      "flagship": false
+    }
+  ],
+  "team": {
+    "enabled": true,
+    "kicker": "OUR TEAM",
+    "titlePlain": "People Behind",
+    "titleEm": "SOLVIA",
+    "description": "Dedicated operators and advisors committed to fast, transparent, and respectful service at every step.",
+    "members": [
+      {
+        "name": "Atul Singh",
+        "role": "FOUNDER & MD",
+        "bio": "Leading Solvia by AKS Enterprises (An AKS EMPIRE Venture) and multi-sector digital services from Govindgarh, Rewa.",
+        "image": "assets/atul.jpg"
+      }
+    ]
+  },
+  "reviews": [
+    {
+      "category": "PAN & MPONLINE",
+      "stars": 5,
+      "quote": "Mera PAN card correction aur Samagra e-KYC bahut hi tezi se aur bina kisi pareshani ke ho gaya. Staff ka behavior bahut helpful hai.",
+      "author": "Rajesh Tiwari, Govindgarh"
+    },
+    {
+      "category": "VEHICLE INSURANCE",
+      "stars": 5,
+      "quote": "Car aur bike dono ka insurance renewal 5 minute mein ho gaya aur policy PDF turant mil gayi. Best service center in Rewa area.",
+      "author": "Ankit Patel, Rewa (M.P.)"
+    },
+    {
+      "category": "WEBSITE & MSME",
+      "stars": 5,
+      "quote": "Apne business ke liye Udyam registration aur website dono Solvia (AKS Enterprises) se banwayi. Professional kaam aur sahi guidance.",
+      "author": "Sandeep Gupta, Govindgarh"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Kya mujhe service book karne ke liye pehle center aana zaroori hai?",
+      "a": "Nahi — aap WhatsApp par documents aur requirement bhej kar booking start kar sakte hain. Kai digital services bina center aaye online hi complete ho jaati hain."
+    },
+    {
+      "q": "PAN card aur vehicle insurance kitni der me mil jaata hai?",
+      "a": "Vehicle insurance PDF lagbhag 5–10 minute me mil jaata hai. Instant e-PAN same day aur physical PAN card standard processing timeline me deliver hota hai."
+    },
+    {
+      "q": "Solvia (AKS Enterprises) center Govindgarh me kis time open rehta hai?",
+      "a": "Humara center Ward No. 09, Govindgarh, Rewa (M.P.) me Monday se Saturday subah 10:00 AM se shaam 6:00 PM tak khula rehta hai (Sunday Off). WhatsApp desk 24×7 available hai."
+    }
+  ],
+  "contact": {
+    "whatsapp": "917804872610",
+    "phoneDisplay": "+91 78048 72610",
+    "email": "empiresaks@gmail.com",
+    "office": "Ward No. 09, Govindgarh, Rewa (M.P.)",
+    "mapUrl": "https://maps.google.com/?q=Govindgarh,Rewa,Madhya+Pradesh",
+    "domainText": "aksempire.com",
+    "domainUrl": "https://aksempires.github.io/Aks/",
+    "footerAbout": "SOLVIA by AKS ENTERPRISES | An AKS EMPIRE Venture. Your trusted one-stop center in Govindgarh, Rewa (M.P.) for MPOnline, CSC, Banking, AEPS, Insurance, Loans, Travel Booking, and Digital Services.",
+    "footerCopyright": "SOLVIA — AKS ENTERPRISES | An AKS EMPIRE Venture. All Rights Reserved.",
+    "hideEmptySocials": false,
+    "socials": {
+      "instagram": "https://www.instagram.com/aks_empires/",
+      "facebook": "https://www.facebook.com/share/1Jx6AJEw26/",
+      "youtube": "",
+      "telegram": "",
+      "x": ""
+    }
+  },
+  "assistant": {
+    "enabled": true,
+    "name": "Aks Solvia — AKS ENTERPRISES",
+    "badgeText": "Aks Solvia",
+    "welcome": "Namaste! Main Solvia hoon — Apki AI Assistant. MPOnline, CSC, PAN, Banking, Insurance, Loan ya Travel Booking — aapko kis service me madad chahiye?"
+  }
+}
